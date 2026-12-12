@@ -1,0 +1,10 @@
+# Streamlit Community Cloud installs from this file (mirrors pyproject.toml core + ui extra).
+langgraph==1.3.3
+langgraph-checkpoint==4.3.2
+langchain==1.6.0
+langchain-core==1.9.4
+langchain-anthropic==1.9.1
+pydantic==2.14.4
+httpx==0.29.0
+python-dotenv==1.2.4
+streamlit==1.67.0

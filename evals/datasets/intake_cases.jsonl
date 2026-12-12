@@ -1,0 +1,12 @@
+{"id": "clear-1", "request": "Data Analyst, Bangalore", "expected": "clear"}
+{"id": "clear-2", "request": "Senior Python Developer, Remote US", "expected": "clear"}
+{"id": "clear-3", "request": "Civil Engineer, Austin, Texas", "expected": "clear"}
+{"id": "clear-4", "request": "Registered Nurse, London", "expected": "clear"}
+{"id": "clear-5", "request": "Machine Learning Engineer, Bengaluru", "expected": "clear"}
+{"id": "amb-1", "request": "Engineer, Texas", "expected": "clarify"}
+{"id": "amb-2", "request": "Senior Engineer, Bangalore", "expected": "clarify"}
+{"id": "amb-3", "request": "Manager, Mumbai", "expected": "clarify"}
+{"id": "amb-4", "request": "Analyst, California", "expected": "clarify"}
+{"id": "amb-5", "request": "Data Scientist", "expected": "clarify"}
+{"id": "vague-1", "request": "Engineer, Texas", "expected": "confirm", "answers": [["not sure", "whatever"], ["no idea", "any"]]}
+{"id": "vague-2", "request": "Consultant, Karnataka", "expected": "confirm", "answers": [["idk", ""], ["dunno", ""]]}
