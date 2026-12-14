@@ -9,6 +9,7 @@
 **Rules:**
 - Write no digits and no quantity words (half, most, majority, minority, few, many, several, nearly, almost, double, triple, all, none, rare, common, dominant, percent, share, proportion, bulk, handful, plenty, scarce) and no number words (one, two, ten, dozen, hundred...).
 - To cite a figure, write the placeholder `{metric_id}` exactly as listed, e.g. `{skill.sql.share}`. Code replaces it with the subject and the number. Use only the metric IDs listed.
+- A placeholder expands to a complete noun phrase that already includes its subject (e.g. `{demand.relevant_count}` becomes "<n> verified relevant postings"). Never repeat that noun around it: write "Demand is healthy, with {demand.relevant_count}.", not "with {demand.relevant_count} relevant postings".
 - Write implications (what to do), not new facts. Do not invent employers, skills or numbers.
 - Mention caveats from the warnings when they matter (e.g. low salary disclosure, excerpt-only skills).
 - `summary`: 2-3 sentences.

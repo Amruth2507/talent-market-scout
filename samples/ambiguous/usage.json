@@ -1,0 +1,240 @@
+{
+  "llm_calls": 14,
+  "llm_input_tokens": 62379,
+  "llm_output_tokens": 20540,
+  "est_cost_usd": 0.3302,
+  "api_network_calls": 8,
+  "by_node": {
+    "intake": {
+      "calls": 2,
+      "input_tokens": 5035,
+      "output_tokens": 389,
+      "seconds": 9.814
+    },
+    "plan_search": {
+      "calls": 1,
+      "input_tokens": 1159,
+      "output_tokens": 523,
+      "seconds": 3.111
+    },
+    "execute_tools": {
+      "calls": 8,
+      "input_tokens": 0,
+      "output_tokens": 0,
+      "seconds": 9.089
+    },
+    "classify_relevance": {
+      "calls": 3,
+      "input_tokens": 20965,
+      "output_tokens": 5506,
+      "seconds": 31.436
+    },
+    "analyse_batch": {
+      "calls": 6,
+      "input_tokens": 28522,
+      "output_tokens": 11962,
+      "seconds": 72.79
+    },
+    "write_brief": {
+      "calls": 1,
+      "input_tokens": 3661,
+      "output_tokens": 711,
+      "seconds": 5.449
+    },
+    "validate_brief": {
+      "calls": 1,
+      "input_tokens": 3037,
+      "output_tokens": 1449,
+      "seconds": 10.141
+    }
+  },
+  "records": [
+    {
+      "node": "intake",
+      "kind": "llm",
+      "model_or_endpoint": "anthropic:claude-sonnet-5-5",
+      "input_tokens": 2473,
+      "output_tokens": 248,
+      "calls": 1,
+      "retries": 0,
+      "seconds": 7.521,
+      "est_cost_usd": 0.007426
+    },
+    {
+      "node": "intake",
+      "kind": "llm",
+      "model_or_endpoint": "anthropic:claude-sonnet-5-5",
+      "input_tokens": 2562,
+      "output_tokens": 141,
+      "calls": 1,
+      "retries": 0,
+      "seconds": 2.293,
+      "est_cost_usd": 0.006534
+    },
+    {
+      "node": "plan_search",
+      "kind": "llm",
+      "model_or_endpoint": "anthropic:claude-sonnet-5-5",
+      "input_tokens": 1159,
+      "output_tokens": 523,
+      "calls": 1,
+      "retries": 0,
+      "seconds": 3.111,
+      "est_cost_usd": 0.007548
+    },
+    {
+      "node": "execute_tools",
+      "kind": "api",
+      "model_or_endpoint": "adzuna:/jobs/us/search",
+      "input_tokens": 0,
+      "output_tokens": 0,
+      "calls": 5,
+      "retries": 0,
+      "seconds": 7.062,
+      "est_cost_usd": null
+    },
+    {
+      "node": "execute_tools",
+      "kind": "api",
+      "model_or_endpoint": "adzuna:/jobs/us/search",
+      "input_tokens": 0,
+      "output_tokens": 0,
+      "calls": 2,
+      "retries": 0,
+      "seconds": 1.51,
+      "est_cost_usd": null
+    },
+    {
+      "node": "execute_tools",
+      "kind": "api",
+      "model_or_endpoint": "adzuna:/jobs/us/search",
+      "input_tokens": 0,
+      "output_tokens": 0,
+      "calls": 1,
+      "retries": 0,
+      "seconds": 0.517,
+      "est_cost_usd": null
+    },
+    {
+      "node": "classify_relevance",
+      "kind": "llm",
+      "model_or_endpoint": "anthropic:claude-sonnet-5-5",
+      "input_tokens": 7071,
+      "output_tokens": 2269,
+      "calls": 1,
+      "retries": 0,
+      "seconds": 14.15,
+      "est_cost_usd": 0.036832
+    },
+    {
+      "node": "classify_relevance",
+      "kind": "llm",
+      "model_or_endpoint": "anthropic:claude-sonnet-5-5",
+      "input_tokens": 6951,
+      "output_tokens": 1580,
+      "calls": 1,
+      "retries": 0,
+      "seconds": 8.589,
+      "est_cost_usd": 0.029702
+    },
+    {
+      "node": "classify_relevance",
+      "kind": "llm",
+      "model_or_endpoint": "anthropic:claude-sonnet-5-5",
+      "input_tokens": 6943,
+      "output_tokens": 1657,
+      "calls": 1,
+      "retries": 0,
+      "seconds": 8.697,
+      "est_cost_usd": 0.030456
+    },
+    {
+      "node": "analyse_batch",
+      "kind": "llm",
+      "model_or_endpoint": "anthropic:claude-sonnet-5-5",
+      "input_tokens": 5389,
+      "output_tokens": 2395,
+      "calls": 1,
+      "retries": 0,
+      "seconds": 14.775,
+      "est_cost_usd": 0.034728
+    },
+    {
+      "node": "analyse_batch",
+      "kind": "llm",
+      "model_or_endpoint": "anthropic:claude-sonnet-5-5",
+      "input_tokens": 5146,
+      "output_tokens": 3365,
+      "calls": 1,
+      "retries": 0,
+      "seconds": 19.604,
+      "est_cost_usd": 0.043942
+    },
+    {
+      "node": "analyse_batch",
+      "kind": "llm",
+      "model_or_endpoint": "anthropic:claude-sonnet-5-5",
+      "input_tokens": 5262,
+      "output_tokens": 2352,
+      "calls": 1,
+      "retries": 0,
+      "seconds": 14.086,
+      "est_cost_usd": 0.034044
+    },
+    {
+      "node": "analyse_batch",
+      "kind": "llm",
+      "model_or_endpoint": "anthropic:claude-sonnet-5-5",
+      "input_tokens": 5216,
+      "output_tokens": 1033,
+      "calls": 1,
+      "retries": 0,
+      "seconds": 6.144,
+      "est_cost_usd": 0.020762
+    },
+    {
+      "node": "analyse_batch",
+      "kind": "llm",
+      "model_or_endpoint": "anthropic:claude-sonnet-5-5",
+      "input_tokens": 5230,
+      "output_tokens": 2561,
+      "calls": 1,
+      "retries": 0,
+      "seconds": 15.725,
+      "est_cost_usd": 0.03607
+    },
+    {
+      "node": "analyse_batch",
+      "kind": "llm",
+      "model_or_endpoint": "anthropic:claude-sonnet-5-5",
+      "input_tokens": 2279,
+      "output_tokens": 256,
+      "calls": 1,
+      "retries": 0,
+      "seconds": 2.456,
+      "est_cost_usd": 0.007118
+    },
+    {
+      "node": "write_brief",
+      "kind": "llm",
+      "model_or_endpoint": "anthropic:claude-sonnet-5-5",
+      "input_tokens": 3661,
+      "output_tokens": 711,
+      "calls": 1,
+      "retries": 0,
+      "seconds": 5.449,
+      "est_cost_usd": 0.014432
+    },
+    {
+      "node": "validate_brief",
+      "kind": "llm",
+      "model_or_endpoint": "anthropic:claude-sonnet-5-5",
+      "input_tokens": 3037,
+      "output_tokens": 1449,
+      "calls": 1,
+      "retries": 0,
+      "seconds": 10.141,
+      "est_cost_usd": 0.020564
+    }
+  ]
+}

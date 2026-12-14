@@ -10,6 +10,7 @@ from typing import Iterable, Optional
 
 from scout import config, facts
 from scout.nodes.common import dedupe
+from scout.redact import redact
 from scout.schemas import QA, InsufficientDataResult, MarketBrief, QueryRecord, UsageRecord
 
 Result = MarketBrief | InsufficientDataResult
@@ -101,12 +102,13 @@ def write_artifacts(result: Result, out_dir: str | Path, qa_log: Optional[list[Q
     out = Path(out_dir)
     out.mkdir(parents=True, exist_ok=True)
     qa = qa_log if qa_log is not None else result.run_notes.questions_and_answers
-    (out / "brief.json").write_text(to_json(result), encoding="utf-8")
-    (out / "brief.md").write_text(to_markdown(result), encoding="utf-8")
-    (out / "questions.json").write_text(json.dumps([q.model_dump() for q in qa], indent=2), encoding="utf-8")
-    (out / "evidence.json").write_text(json.dumps(evidence(result), indent=2, default=str), encoding="utf-8")
+    files = {"brief.json": to_json(result), "brief.md": to_markdown(result),
+             "questions.json": json.dumps([q.model_dump() for q in qa], indent=2),
+             "evidence.json": json.dumps(evidence(result), indent=2, default=str)}
     if usage is not None:
-        (out / "usage.json").write_text(json.dumps(usage_summary(usage), indent=2), encoding="utf-8")
+        files["usage.json"] = json.dumps(usage_summary(usage), indent=2)
+    for name, text in files.items():   # artifacts get published: never let a credential through
+        (out / name).write_text(redact(text), encoding="utf-8")
     return out
 
 

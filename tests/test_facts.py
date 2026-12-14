@@ -63,3 +63,25 @@ def test_render_salary_and_employer_rank():
                  unit="postings", denominator=3, method="m", confidence="Low",
                  supporting=[rec("a", "Acme", 1, 2), rec("b", "Acme", 1, 2), rec("c", "Beta", 2, 1)])
     assert facts.render_inline(top) == "top employers: Acme (2), Beta (1)"
+
+
+def count_metric():
+    return Metric(metric_id="demand.relevant_count", kind="count", subject="verified relevant postings", value=68,
+                  unit="postings", method="m", supporting=[], confidence="High")
+
+
+@pytest.mark.parametrize("text,expected", [
+    ("Demand is healthy, with {demand.relevant_count} relevant postings across employers.",
+     "Demand is healthy, with 68 verified relevant postings across employers."),
+    ("With {demand.relevant_count} postings, act fast.", "With 68 verified relevant postings, act fast."),
+    ("With {demand.relevant_count}, act fast.", "With 68 verified relevant postings, act fast."),
+    ("With {demand.relevant_count} postingsXYZ.", "With 68 verified relevant postings postingsXYZ."),  # whole words only
+])
+def test_resolve_drops_echoed_noun(text, expected):
+    assert facts.resolve(text, {"demand.relevant_count": count_metric()}) == expected
+
+
+def test_resolve_never_trims_after_parenthesised_phrase():
+    text = "Lead with {skill.sql.share} SQL skills."
+    assert facts.resolve(text, {"skill.sql.share": skill_metric()}) == \
+        "Lead with SQL (25 of 100 analysed postings, 25%) SQL skills."

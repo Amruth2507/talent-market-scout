@@ -132,12 +132,21 @@ Places where the spec left room, and what this code does:
 ## Thresholds (hypotheses; check against live samples)
 
 `EMPLOYERS_HIGH = 15`, `EMPLOYERS_LOW = 5`, `TOP_EMPLOYER_SHARE_MAX = 0.30`, `MIN_RELEVANCE_RATE = 0.5`, `CONF_HIGH/MEDIUM = 30/10`, `MIN_USABLE_SALARIES = 5`. Distinct employers are counted inside a fetch-capped sample (at most 5 pages x 50 per query), so the thresholds sit well below `TARGET_POSTINGS`.
-*Live check: TODO after the two live sample runs (record observed employer counts and top-employer share here).*
+*Live check (2026-12-14 samples, `claude-sonnet-5-5`):*
+
+| Sample | Relevant / fetched | Distinct employers | Top-employer share | Round-0 relevance | Usable salaries | Outlook |
+|---|---|---|---|---|---|---|
+| Data Analyst, Bangalore | 77 / 350 | 60 | 3.9% | 60.0% | 8 | Hard to fill (O3) |
+| Software Engineer, Austin | 105 / 315 | 56 | 13.3% (Amazon) | 88.2% | 59 | Hard to fill (O3) |
+
+Both markets clear `EMPLOYERS_HIGH` by a wide margin and sit far below `TOP_EMPLOYER_SHARE_MAX`, so with two samples the employer thresholds do not yet discriminate between these markets; a thin-market sample is needed to test `EMPLOYERS_LOW`. Relevance passed `MIN_RELEVANCE_RATE` in both. Bangalore salary disclosure is low (8 usable), which correctly drops pay confidence to Low.
 
 ## Cost and inference benchmark
 
-* *Cost per run: TODO from `usage.json` of the live samples* (`est_cost_usd` uses the per-MTok prices in `config.LLM_PRICES_PER_MTOK`).
-* *Benchmark table: TODO, run `python evals/benchmark_inference.py`* (configs A 20/1, B 20/3, C 50/3; reject any config with lost IDs; choose the cheapest passing one).
+* **Cost per run** (from the samples' `usage.json`, `claude-sonnet-5-5` at $2 / $10 per MTok in/out):
+  Data Analyst, Bangalore: 20 LLM calls, 95.7k / 31.1k tokens, **~$0.50**, 15 Adzuna calls (needed broadening rounds);
+  Software Engineer, Austin: 14 LLM calls, 62.4k / 20.5k tokens, **~$0.33**, 8 Adzuna calls. Budget roughly $0.25-0.50 per run.
+* **Benchmark: not run yet.** It needs hand-labelled postings (`export_for_labelling.py` then labels in `skills_gold.jsonl`); then run `python evals/benchmark_inference.py` (configs A 20/1, B 20/3, C 50/3; reject any config with lost IDs; choose the cheapest passing one). Defaults stay at batch 20 / concurrency 3 until measured.
 
 ## Evaluation
 

@@ -1,0 +1,14 @@
+[
+  {
+    "question": "Which engineering discipline do you mean (for example civil, electrical, mechanical, software)?",
+    "answer": "Software",
+    "round": 1,
+    "kind": "clarify"
+  },
+  {
+    "question": "Should I focus on a specific city in Texas, or search the whole state?",
+    "answer": "Austin",
+    "round": 1,
+    "kind": "clarify"
+  }
+]

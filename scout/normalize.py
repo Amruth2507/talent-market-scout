@@ -5,6 +5,7 @@ import hashlib
 import re
 import unicodedata
 from typing import Iterable, Optional
+from urllib.parse import parse_qsl, urlencode, urlsplit, urlunsplit
 
 from scout.schemas import HiringRequest, Posting
 
@@ -104,9 +105,19 @@ def normalize_raw(raw: dict, retrieved_at: str) -> dict:
         "salary_is_predicted": _parse_predicted(raw.get("salary_is_predicted")),
         "contract_type": raw.get("contract_type"),
         "contract_time": raw.get("contract_time"),
-        "redirect_url": str(raw.get("redirect_url") or ""),
+        "redirect_url": clean_url(str(raw.get("redirect_url") or "")),
         "retrieved_at": retrieved_at,
     }
+
+
+def clean_url(url: str) -> str:
+    """Drop tracking and credential query params: Adzuna puts the app_id in ``utm_source``."""
+    if not url:
+        return ""
+    parts = urlsplit(url)
+    keep = [(k, v) for k, v in parse_qsl(parts.query, keep_blank_values=True)
+            if not k.lower().startswith("utm_") and k.lower() not in {"app_id", "app_key"}]
+    return urlunsplit(parts._replace(query=urlencode(keep)))
 
 
 # ---------------------------------------------------------------- dedupe

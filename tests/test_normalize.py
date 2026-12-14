@@ -56,3 +56,15 @@ def test_work_mode_filters():
 def test_norm_company_strips_suffixes():
     assert norm_company("Acme Pvt. Ltd.") == norm_company("ACME") == "acme"
     assert norm_company("Unknown") is None
+
+
+def test_clean_url_strips_tracking_and_credentials():
+    from scout.normalize import clean_url
+    url = "https://www.adzuna.in/details/123?utm_medium=api&utm_source=abc123&se=x&app_key=k"
+    assert clean_url(url) == "https://www.adzuna.in/details/123?se=x"
+    assert clean_url("") == ""
+
+
+def test_normalised_posting_has_no_app_id():
+    raw = {"id": "1", "title": "Analyst", "redirect_url": "https://www.adzuna.in/details/1?utm_source=abc123"}
+    assert "abc123" not in normalize_raw(raw, "t")["redirect_url"]

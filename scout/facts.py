@@ -154,7 +154,38 @@ def find_violations(text: str, metric_ids: Iterable[str], allowed_tokens: set[st
     return list(dict.fromkeys(bad))
 
 
+def _echo_len(rendered: str, after: str, max_words: int = 4) -> int:
+    """Length of a leading run in ``after`` that repeats the tail of ``rendered``.
+
+    The LLM sometimes writes the noun again after a placeholder that already carries it
+    ('{demand.relevant_count} relevant postings' -> '68 verified relevant postings relevant postings').
+    Returns how many characters of ``after`` to drop (0 when there is no echo); longest echo wins.
+    """
+    tail = rendered.split()
+    for k in range(min(max_words, len(tail)), 0, -1):
+        words = tail[-k:]
+        if not words[-1][-1:].isalpha():   # phrases ending in ')' or digits never echo
+            continue
+        m = re.match(r"\s+" + r"\s+".join(map(re.escape, words)) + r"\b", after, re.IGNORECASE)
+        if m:
+            return m.end()
+    return 0
+
+
 def resolve(text: str, metrics: dict[str, Metric]) -> str:
-    """Replace every {metric_id} with its subject-bearing inline rendering."""
-    return PLACEHOLDER_RE.sub(lambda mt: render_inline(metrics[mt.group(1)]) if mt.group(1) in metrics
-                              else mt.group(0), text)
+    """Replace every {metric_id} with its subject-bearing inline rendering (dropping echoed nouns)."""
+    out, pos = [], 0
+    for mt in PLACEHOLDER_RE.finditer(text):
+        if mt.start() < pos:      # inside an echo we already dropped
+            continue
+        out.append(text[pos:mt.start()])
+        m = metrics.get(mt.group(1))
+        if m is None:
+            out.append(mt.group(0))
+            pos = mt.end()
+            continue
+        rendered = render_inline(m)
+        out.append(rendered)
+        pos = mt.end() + _echo_len(rendered, text[mt.end():])
+    out.append(text[pos:])
+    return "".join(out)

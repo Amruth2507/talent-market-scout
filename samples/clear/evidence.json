@@ -1,0 +1,4595 @@
+{
+  "role": "Data Analyst",
+  "location": "Bangalore",
+  "currency": "INR",
+  "generated_at": "2026-12-14T18:55:07+00:00",
+  "attribution": "Jobs data by Adzuna",
+  "metrics": {
+    "demand.relevant_count": {
+      "subject": "verified relevant postings",
+      "kind": "count",
+      "value": 77.0,
+      "unit": "postings",
+      "numerator": null,
+      "denominator": null,
+      "method": "count of unique postings classified relevant, all rounds",
+      "confidence": "High",
+      "excluded": {},
+      "supporting": [
+        {
+          "posting_id": "5930114568",
+          "values": {
+            "title": "Senior Data Analyst II",
+            "company": "RELX INC",
+            "created": "2026-10-16T11:32:08Z"
+          },
+          "source_url": "https://www.adzuna.in/details/5930114568",
+          "retrieved_at": "2026-12-14T18:53:57+00:00"
+        },
+        {
+          "posting_id": "5931482054",
+          "values": {
+            "title": "Data Analyst \u2013 Financial Services Domain",
+            "company": "Livec Staffing Services Private Limited",
+            "created": "2026-10-17T07:55:28Z"
+          },
+          "source_url": "https://www.adzuna.in/details/5931482054",
+          "retrieved_at": "2026-12-14T18:53:57+00:00"
+        },
+        {
+          "posting_id": "5931827287",
+          "values": {
+            "title": "Marketing Data Analyst",
+            "company": "Cross Border Talents",
+            "created": "2026-10-17T12:53:41Z"
+          },
+          "source_url": "https://www.adzuna.in/details/5931827287",
+          "retrieved_at": "2026-12-14T18:53:57+00:00"
+        },
+        {
+          "posting_id": "5932384734",
+          "values": {
+            "title": "Senior Data Analyst",
+            "company": "MiQ",
+            "created": "2026-10-17T21:35:24Z"
+          },
+          "source_url": "https://www.adzuna.in/details/5932384734",
+          "retrieved_at": "2026-12-14T18:53:57+00:00"
+        },
+        {
+          "posting_id": "5935580888",
+          "values": {
+            "title": "Data Analyst",
+            "company": "GE Vernova",
+            "created": "2026-10-20T22:06:33Z"
+          },
+          "source_url": "https://www.adzuna.in/details/5935580888",
+          "retrieved_at": "2026-12-14T18:53:57+00:00"
+        },
+        {
+          "posting_id": "5936315371",
+          "values": {
+            "title": "Data/Information Management Analyst",
+            "company": "Citigroup",
+            "created": "2026-10-21T11:33:35Z"
+          },
+          "source_url": "https://www.adzuna.in/details/5936315371",
+          "retrieved_at": "2026-12-14T18:53:57+00:00"
+        },
+        {
+          "posting_id": "5939439819",
+          "values": {
+            "title": "Sustainability Data Analyst",
+            "company": "Revantage",
+            "created": "2026-10-23T21:25:49Z"
+          },
+          "source_url": "https://www.adzuna.in/details/5939439819",
+          "retrieved_at": "2026-12-14T18:53:57+00:00"
+        },
+        {
+          "posting_id": "5945911691",
+          "values": {
+            "title": "Principal Data Analyst",
+            "company": "Ethos Life",
+            "created": "2026-10-29T21:29:28Z"
+          },
+          "source_url": "https://www.adzuna.in/details/5945911691",
+          "retrieved_at": "2026-12-14T18:53:57+00:00"
+        },
+        {
+          "posting_id": "5953983084",
+          "values": {
+            "title": "Data Analyst / Business Intelligence Developer",
+            "company": "PrimeTalentBridge",
+            "created": "2026-11-05T13:33:33Z"
+          },
+          "source_url": "https://www.adzuna.in/details/5953983084",
+          "retrieved_at": "2026-12-14T18:53:57+00:00"
+        },
+        {
+          "posting_id": "5955041425",
+          "values": {
+            "title": "Data Analyst",
+            "company": "Rentomojo",
+            "created": "2026-11-06T08:53:55Z"
+          },
+          "source_url": "https://www.adzuna.in/details/5955041425",
+          "retrieved_at": "2026-12-14T18:53:57+00:00"
+        },
+        {
+          "posting_id": "5956638570",
+          "values": {
+            "title": "Senior Data Analyst",
+            "company": "Aqilea",
+            "created": "2026-11-07T13:39:09Z"
+          },
+          "source_url": "https://www.adzuna.in/details/5956638570",
+          "retrieved_at": "2026-12-14T18:53:57+00:00"
+        },
+        {
+          "posting_id": "5957706366",
+          "values": {
+            "title": "Techno-Functional Data Analyst",
+            "company": "Luxoft India Llp",
+            "created": "2026-11-08T10:48:31Z"
+          },
+          "source_url": "https://www.adzuna.in/details/5957706366",
+          "retrieved_at": "2026-12-14T18:53:57+00:00"
+        },
+        {
+          "posting_id": "5960011073",
+          "values": {
+            "title": "Lead Market Data Analyst I",
+            "company": "Kroger Capability Center",
+            "created": "2026-11-10T12:25:28Z"
+          },
+          "source_url": "https://www.adzuna.in/details/5960011073",
+          "retrieved_at": "2026-12-14T18:53:57+00:00"
+        },
+        {
+          "posting_id": "5963084588",
+          "values": {
+            "title": "Senior Clinical Data Analyst",
+            "company": "HyrHub",
+            "created": "2026-11-12T18:32:49Z"
+          },
+          "source_url": "https://www.adzuna.in/details/5963084588",
+          "retrieved_at": "2026-12-14T18:53:57+00:00"
+        },
+        {
+          "posting_id": "5963463980",
+          "values": {
+            "title": "Data Analyst -Technical Lead",
+            "company": "RGBSI",
+            "created": "2026-11-12T22:20:31Z"
+          },
+          "source_url": "https://www.adzuna.in/details/5963463980",
+          "retrieved_at": "2026-12-14T18:53:57+00:00"
+        },
+        {
+          "posting_id": "5964494066",
+          "values": {
+            "title": "Clinical Data Analyst",
+            "company": "HyrHub",
+            "created": "2026-11-13T18:33:17Z"
+          },
+          "source_url": "https://www.adzuna.in/details/5964494066",
+          "retrieved_at": "2026-12-14T18:53:57+00:00"
+        },
+        {
+          "posting_id": "5964769841",
+          "values": {
+            "title": "Analyst, Data Governance & Reporting, Brio India",
+            "company": "Revantage",
+            "created": "2026-11-13T22:16:30Z"
+          },
+          "source_url": "https://www.adzuna.in/details/5964769841",
+          "retrieved_at": "2026-12-14T18:53:57+00:00"
+        },
+        {
+          "posting_id": "5964774530",
+          "values": {
+            "title": "Data Analyst",
+            "company": "Fam",
+            "created": "2026-11-13T22:20:16Z"
+          },
+          "source_url": "https://www.adzuna.in/details/5964774530",
+          "retrieved_at": "2026-12-14T18:53:57+00:00"
+        },
+        {
+          "posting_id": "5964782207",
+          "values": {
+            "title": "Finance and Strategy Data Analyst",
+            "company": "Stripe",
+            "created": "2026-11-13T22:28:07Z"
+          },
+          "source_url": "https://www.adzuna.in/details/5964782207",
+          "retrieved_at": "2026-12-14T18:53:57+00:00"
+        },
+        {
+          "posting_id": "5967963685",
+          "values": {
+            "title": "Senior Analyst, Pricing Analytics",
+            "company": "Lowe's Home Centers",
+            "created": "2026-11-16T22:06:25Z"
+          },
+          "source_url": "https://www.adzuna.in/details/5967963685",
+          "retrieved_at": "2026-12-14T18:53:39+00:00"
+        },
+        {
+          "posting_id": "5967974292",
+          "values": {
+            "title": "Business Analyst Data Analyst JobID JC0015828",
+            "company": "WLEN WorldJobs LLP",
+            "created": "2026-11-16T22:16:20Z"
+          },
+          "source_url": "https://www.adzuna.in/details/5967974292",
+          "retrieved_at": "2026-12-14T18:53:15+00:00"
+        },
+        {
+          "posting_id": "5969568911",
+          "values": {
+            "title": "Data Analyst",
+            "company": "Eurofins GSC IT DC",
+            "created": "2026-11-18T06:48:50Z"
+          },
+          "source_url": "https://www.adzuna.in/details/5969568911",
+          "retrieved_at": "2026-12-14T18:53:15+00:00"
+        },
+        {
+          "posting_id": "5969967237",
+          "values": {
+            "title": "Senior Analyst - Pricing Strategy & Analytics, Python, Sql from 8 years",
+            "company": "Cisco",
+            "created": "2026-11-18T12:36:14Z"
+          },
+          "source_url": "https://www.adzuna.in/details/5969967237",
+          "retrieved_at": "2026-12-14T18:53:39+00:00"
+        },
+        {
+          "posting_id": "5970531286",
+          "values": {
+            "title": "Senior Data Analyst",
+            "company": "Noora Health",
+            "created": "2026-11-18T22:11:44Z"
+          },
+          "source_url": "https://www.adzuna.in/details/5970531286",
+          "retrieved_at": "2026-12-14T18:53:15+00:00"
+        },
+        {
+          "posting_id": "5970540866",
+          "values": {
+            "title": "Senior Analyst, Analytics & Insights - Programmatic",
+            "company": "Zeta Global",
+            "created": "2026-11-18T22:19:29Z"
+          },
+          "source_url": "https://www.adzuna.in/details/5970540866",
+          "retrieved_at": "2026-12-14T18:53:39+00:00"
+        },
+        {
+          "posting_id": "5972370915",
+          "values": {
+            "title": "Data Analyst",
+            "company": "Gururo",
+            "created": "2026-11-20T09:33:51Z"
+          },
+          "source_url": "https://www.adzuna.in/details/5972370915",
+          "retrieved_at": "2026-12-14T18:53:15+00:00"
+        },
+        {
+          "posting_id": "5972408749",
+          "values": {
+            "title": "Data Analyst",
+            "company": "Aditi Tech Consulting Private Limited",
+            "created": "2026-11-20T09:41:04Z"
+          },
+          "source_url": "https://www.adzuna.in/details/5972408749",
+          "retrieved_at": "2026-12-14T18:53:15+00:00"
+        },
+        {
+          "posting_id": "5972595057",
+          "values": {
+            "title": "Data Analyst and Auditor Support - Environment Health and Safety",
+            "company": "3M",
+            "created": "2026-11-20T12:35:39Z"
+          },
+          "source_url": "https://www.adzuna.in/details/5972595057",
+          "retrieved_at": "2026-12-14T18:53:15+00:00"
+        },
+        {
+          "posting_id": "5973090724",
+          "values": {
+            "title": "Analyst - Supply Chain Analytics",
+            "company": "Wesco",
+            "created": "2026-11-20T22:18:01Z"
+          },
+          "source_url": "https://www.adzuna.in/details/5973090724",
+          "retrieved_at": "2026-12-14T18:53:39+00:00"
+        },
+        {
+          "posting_id": "5973111570",
+          "values": {
+            "title": "AI Data Analyst",
+            "company": "Rockwell Automation",
+            "created": "2026-11-20T22:34:58Z"
+          },
+          "source_url": "https://www.adzuna.in/details/5973111570",
+          "retrieved_at": "2026-12-14T18:53:15+00:00"
+        },
+        {
+          "posting_id": "5973688210",
+          "values": {
+            "title": "Analyst - Supply Chain Analytics",
+            "company": "WESCO",
+            "created": "2026-11-21T12:34:40Z"
+          },
+          "source_url": "https://www.adzuna.in/details/5973688210",
+          "retrieved_at": "2026-12-14T18:53:39+00:00"
+        },
+        {
+          "posting_id": "5975254354",
+          "values": {
+            "title": "Blockchain Reference Data Analyst",
+            "company": "Lukka",
+            "created": "2026-11-22T22:25:15Z"
+          },
+          "source_url": "https://www.adzuna.in/details/5975254354",
+          "retrieved_at": "2026-12-14T18:53:14+00:00"
+        },
+        {
+          "posting_id": "5977501417",
+          "values": {
+            "title": "Lead Analyst, Market Analytics (NORAM Shift) - MARKET ANALYTICS - GBS, Bengaluru",
+            "company": "Allegis Global Solutions",
+            "created": "2026-11-25T00:58:15Z"
+          },
+          "source_url": "https://www.adzuna.in/details/5977501417",
+          "retrieved_at": "2026-12-14T18:53:39+00:00"
+        },
+        {
+          "posting_id": "5979231708",
+          "values": {
+            "title": "Lead Analyst, Market Analytics (NORAM Shift) - MARKET ANALYTICS - GBS, Bengaluru",
+            "company": "Allegis Global Solutions",
+            "created": "2026-11-26T12:37:36Z"
+          },
+          "source_url": "https://www.adzuna.in/details/5979231708",
+          "retrieved_at": "2026-12-14T18:53:39+00:00"
+        },
+        {
+          "posting_id": "5979238099",
+          "values": {
+            "title": "Data Analyst",
+            "company": "Zimmer Biomet",
+            "created": "2026-11-26T12:42:37Z"
+          },
+          "source_url": "https://www.adzuna.in/details/5979238099",
+          "retrieved_at": "2026-12-14T18:53:14+00:00"
+        },
+        {
+          "posting_id": "5982300432",
+          "values": {
+            "title": "Data Analyst",
+            "company": "IBM",
+            "created": "2026-11-29T09:41:51Z"
+          },
+          "source_url": "https://www.adzuna.in/details/5982300432",
+          "retrieved_at": "2026-12-14T18:53:14+00:00"
+        },
+        {
+          "posting_id": "5983333533",
+          "values": {
+            "title": "DATA ANALYST L3",
+            "company": "Wipro",
+            "created": "2026-11-30T18:17:20Z"
+          },
+          "source_url": "https://www.adzuna.in/details/5983333533",
+          "retrieved_at": "2026-12-14T18:53:14+00:00"
+        },
+        {
+          "posting_id": "5983734064",
+          "values": {
+            "title": "Data Analyst",
+            "company": "Smiths Detection",
+            "created": "2026-12-01T07:05:49Z"
+          },
+          "source_url": "https://www.adzuna.in/details/5983734064",
+          "retrieved_at": "2026-12-14T18:53:14+00:00"
+        },
+        {
+          "posting_id": "5984617951",
+          "values": {
+            "title": "Analyst / Senior Analyst - Growth Analytics",
+            "company": "Apna",
+            "created": "2026-12-01T18:25:21Z"
+          },
+          "source_url": "https://www.adzuna.in/details/5984617951",
+          "retrieved_at": "2026-12-14T18:53:39+00:00"
+        },
+        {
+          "posting_id": "5984919007",
+          "values": {
+            "title": "Product Development Data Analyst and Client Reporting Specialist, Assistant Vice President",
+            "company": "State Street",
+            "created": "2026-12-01T22:41:19Z"
+          },
+          "source_url": "https://www.adzuna.in/details/5984919007",
+          "retrieved_at": "2026-12-14T18:53:14+00:00"
+        },
+        {
+          "posting_id": "5986177203",
+          "values": {
+            "title": "(Senior) Data Analyst",
+            "company": "Euromonitor",
+            "created": "2026-12-02T18:18:10Z"
+          },
+          "source_url": "https://www.adzuna.in/details/5986177203",
+          "retrieved_at": "2026-12-14T18:53:14+00:00"
+        },
+        {
+          "posting_id": "5987233012",
+          "values": {
+            "title": "Sr. Data Analyst",
+            "company": "Time Hack Consulting",
+            "created": "2026-12-03T09:40:21Z"
+          },
+          "source_url": "https://www.adzuna.in/details/5987233012",
+          "retrieved_at": "2026-12-14T18:53:14+00:00"
+        },
+        {
+          "posting_id": "5987239980",
+          "values": {
+            "title": "Data Analyst",
+            "company": "ascendion",
+            "created": "2026-12-03T09:43:44Z"
+          },
+          "source_url": "https://www.adzuna.in/details/5987239980",
+          "retrieved_at": "2026-12-14T18:53:14+00:00"
+        },
+        {
+          "posting_id": "5987462482",
+          "values": {
+            "title": "Senior Data Analyst",
+            "company": "Target",
+            "created": "2026-12-03T12:43:48Z"
+          },
+          "source_url": "https://www.adzuna.in/details/5987462482",
+          "retrieved_at": "2026-12-14T18:53:14+00:00"
+        },
+        {
+          "posting_id": "5988869388",
+          "values": {
+            "title": "BI/Data Analyst - Power Platform",
+            "company": "Eurofins GSC IT DC",
+            "created": "2026-12-04T07:24:41Z"
+          },
+          "source_url": "https://www.adzuna.in/details/5988869388",
+          "retrieved_at": "2026-12-14T18:53:14+00:00"
+        },
+        {
+          "posting_id": "5988869393",
+          "values": {
+            "title": "Senior Data Analyst",
+            "company": "Eurofins GSC IT DC",
+            "created": "2026-12-04T07:24:41Z"
+          },
+          "source_url": "https://www.adzuna.in/details/5988869393",
+          "retrieved_at": "2026-12-14T18:53:14+00:00"
+        },
+        {
+          "posting_id": "5989225268",
+          "values": {
+            "title": "Senior Analyst, Reporting & Analytics",
+            "company": "J&J Family of Companies",
+            "created": "2026-12-04T12:44:36Z"
+          },
+          "source_url": "https://www.adzuna.in/details/5989225268",
+          "retrieved_at": "2026-12-14T18:53:39+00:00"
+        },
+        {
+          "posting_id": "5989783492",
+          "values": {
+            "title": "Data Analyst",
+            "company": "India\u2019s first online school",
+            "created": "2026-12-04T22:07:50Z"
+          },
+          "source_url": "https://www.adzuna.in/details/5989783492",
+          "retrieved_at": "2026-12-14T18:53:14+00:00"
+        },
+        {
+          "posting_id": "5989799311",
+          "values": {
+            "title": "Senior Analyst, Reporting & Analytics",
+            "company": "Johnson & Johnson",
+            "created": "2026-12-04T22:18:57Z"
+          },
+          "source_url": "https://www.adzuna.in/details/5989799311",
+          "retrieved_at": "2026-12-14T18:53:39+00:00"
+        },
+        {
+          "posting_id": "5990723811",
+          "values": {
+            "title": "Senior Data Analyst",
+            "company": "Epsilon",
+            "created": "2026-12-05T12:41:12Z"
+          },
+          "source_url": "https://www.adzuna.in/details/5990723811",
+          "retrieved_at": "2026-12-14T18:53:14+00:00"
+        },
+        {
+          "posting_id": "5991319463",
+          "values": {
+            "title": "Data Analyst- Finance",
+            "company": "Paytm",
+            "created": "2026-12-05T22:11:21Z"
+          },
+          "source_url": "https://www.adzuna.in/details/5991319463",
+          "retrieved_at": "2026-12-14T18:53:14+00:00"
+        },
+        {
+          "posting_id": "5991326024",
+          "values": {
+            "title": "Competitive Analytics Senior Analyst",
+            "company": "eBay",
+            "created": "2026-12-05T22:16:38Z"
+          },
+          "source_url": "https://www.adzuna.in/details/5991326024",
+          "retrieved_at": "2026-12-14T18:53:39+00:00"
+        },
+        {
+          "posting_id": "5993356835",
+          "values": {
+            "title": "Senior Data Analyst, Ingredients (6 Months Fixed Contract)",
+            "company": "Euromonitor",
+            "created": "2026-12-07T18:20:57Z"
+          },
+          "source_url": "https://www.adzuna.in/details/5993356835",
+          "retrieved_at": "2026-12-14T18:53:14+00:00"
+        },
+        {
+          "posting_id": "5994272064",
+          "values": {
+            "title": "ANALYST DATA & INSIGHTS",
+            "company": "TE Connectivity",
+            "created": "2026-12-08T12:45:59Z"
+          },
+          "source_url": "https://www.adzuna.in/details/5994272064",
+          "retrieved_at": "2026-12-14T18:53:14+00:00"
+        },
+        {
+          "posting_id": "5994548741",
+          "values": {
+            "title": "Senior Data Analyst",
+            "company": "7-Eleven Global Solution Center \u2013 India",
+            "created": "2026-12-08T18:22:15Z"
+          },
+          "source_url": "https://www.adzuna.in/details/5994548741",
+          "retrieved_at": "2026-12-14T18:53:14+00:00"
+        },
+        {
+          "posting_id": "5995666089",
+          "values": {
+            "title": "Data Analyst",
+            "company": "Danaher Corporation",
+            "created": "2026-12-09T12:44:10Z"
+          },
+          "source_url": "https://www.adzuna.in/details/5995666089",
+          "retrieved_at": "2026-12-14T18:53:14+00:00"
+        },
+        {
+          "posting_id": "5996252513",
+          "values": {
+            "title": "Data Analyst II",
+            "company": "MiQ",
+            "created": "2026-12-09T22:13:58Z"
+          },
+          "source_url": "https://www.adzuna.in/details/5996252513",
+          "retrieved_at": "2026-12-14T18:53:14+00:00"
+        },
+        {
+          "posting_id": "5996255177",
+          "values": {
+            "title": "Salesforce Data & Reporting Analyst",
+            "company": "Cushman & Wakefield",
+            "created": "2026-12-09T22:16:01Z"
+          },
+          "source_url": "https://www.adzuna.in/details/5996255177",
+          "retrieved_at": "2026-12-14T18:53:14+00:00"
+        },
+        {
+          "posting_id": "5996767200",
+          "values": {
+            "title": "Senior Data Analyst",
+            "company": "Smiths Detection",
+            "created": "2026-12-10T07:20:23Z"
+          },
+          "source_url": "https://www.adzuna.in/details/5996767200",
+          "retrieved_at": "2026-12-14T18:53:14+00:00"
+        },
+        {
+          "posting_id": "5997996462",
+          "values": {
+            "title": "Senior Data Analyst",
+            "company": "Scripbox",
+            "created": "2026-12-10T20:50:04Z"
+          },
+          "source_url": "https://www.adzuna.in/details/5997996462",
+          "retrieved_at": "2026-12-14T18:53:14+00:00"
+        },
+        {
+          "posting_id": "5998138358",
+          "values": {
+            "title": "AML/KYC Management Information (MI) & Reporting - Senior Associate",
+            "company": "State Street",
+            "created": "2026-12-10T22:28:12Z"
+          },
+          "source_url": "https://www.adzuna.in/details/5998138358",
+          "retrieved_at": "2026-12-14T18:54:04+00:00"
+        },
+        {
+          "posting_id": "5998156198",
+          "values": {
+            "title": "Client Insights Assistant Manager",
+            "company": "Cushman & Wakefield",
+            "created": "2026-12-10T22:34:45Z"
+          },
+          "source_url": "https://www.adzuna.in/details/5998156198",
+          "retrieved_at": "2026-12-14T18:54:04+00:00"
+        },
+        {
+          "posting_id": "5998961149",
+          "values": {
+            "title": "Data Analytics Leader",
+            "company": "Zorba Consulting India",
+            "created": "2026-12-11T09:49:40Z"
+          },
+          "source_url": "https://www.adzuna.in/details/5998961149",
+          "retrieved_at": "2026-12-14T18:54:04+00:00"
+        },
+        {
+          "posting_id": "5998961300",
+          "values": {
+            "title": "DE Lead",
+            "company": "Zorba Consulting India",
+            "created": "2026-12-11T09:49:41Z"
+          },
+          "source_url": "https://www.adzuna.in/details/5998961300",
+          "retrieved_at": "2026-12-14T18:54:04+00:00"
+        },
+        {
+          "posting_id": "5999003961",
+          "values": {
+            "title": "SAP BO Reporting Specialist",
+            "company": "Welocity",
+            "created": "2026-12-11T10:29:15Z"
+          },
+          "source_url": "https://www.adzuna.in/details/5999003961",
+          "retrieved_at": "2026-12-14T18:54:04+00:00"
+        },
+        {
+          "posting_id": "6000799289",
+          "values": {
+            "title": "Insights Analyst Lead, Google Cloud",
+            "company": "Google",
+            "created": "2026-12-12T12:45:27Z"
+          },
+          "source_url": "https://www.adzuna.in/details/6000799289",
+          "retrieved_at": "2026-12-14T18:54:00+00:00"
+        },
+        {
+          "posting_id": "6000804540",
+          "values": {
+            "title": "Data Analyst",
+            "company": "Insight Global",
+            "created": "2026-12-12T12:46:12Z"
+          },
+          "source_url": "https://www.adzuna.in/details/6000804540",
+          "retrieved_at": "2026-12-14T18:53:14+00:00"
+        },
+        {
+          "posting_id": "6000805227",
+          "values": {
+            "title": "Data Analyst",
+            "company": "Kyndryl",
+            "created": "2026-12-12T12:46:17Z"
+          },
+          "source_url": "https://www.adzuna.in/details/6000805227",
+          "retrieved_at": "2026-12-14T18:53:14+00:00"
+        },
+        {
+          "posting_id": "6001429083",
+          "values": {
+            "title": "Senior Analyst/Associate - Data Analyst",
+            "company": "Future Standard",
+            "created": "2026-12-12T22:10:19Z"
+          },
+          "source_url": "https://www.adzuna.in/details/6001429083",
+          "retrieved_at": "2026-12-14T18:53:14+00:00"
+        },
+        {
+          "posting_id": "6001440839",
+          "values": {
+            "title": "Senior Analyst - Digital Analytics",
+            "company": "Avnet",
+            "created": "2026-12-12T22:18:23Z"
+          },
+          "source_url": "https://www.adzuna.in/details/6001440839",
+          "retrieved_at": "2026-12-14T18:53:39+00:00"
+        },
+        {
+          "posting_id": "6001443804",
+          "values": {
+            "title": "Senior Product Analyst",
+            "company": "Olyv",
+            "created": "2026-12-12T22:20:25Z"
+          },
+          "source_url": "https://www.adzuna.in/details/6001443804",
+          "retrieved_at": "2026-12-14T18:54:00+00:00"
+        },
+        {
+          "posting_id": "6001459846",
+          "values": {
+            "title": "Insights Analyst Lead, Google Cloud",
+            "company": "Google",
+            "created": "2026-12-12T22:32:07Z"
+          },
+          "source_url": "https://www.adzuna.in/details/6001459846",
+          "retrieved_at": "2026-12-14T18:54:00+00:00"
+        },
+        {
+          "posting_id": "6001461608",
+          "values": {
+            "title": "Data Analyst",
+            "company": "Cisco",
+            "created": "2026-12-12T22:34:04Z"
+          },
+          "source_url": "https://www.adzuna.in/details/6001461608",
+          "retrieved_at": "2026-12-14T18:53:14+00:00"
+        },
+        {
+          "posting_id": "6002218535",
+          "values": {
+            "title": "Business Analyst Support, ROW AOP",
+            "company": "Amazon",
+            "created": "2026-12-13T12:44:57Z"
+          },
+          "source_url": "https://www.adzuna.in/details/6002218535",
+          "retrieved_at": "2026-12-14T18:54:00+00:00"
+        },
+        {
+          "posting_id": "6002218969",
+          "values": {
+            "title": "Data Analyst",
+            "company": "Cisco",
+            "created": "2026-12-13T12:45:28Z"
+          },
+          "source_url": "https://www.adzuna.in/details/6002218969",
+          "retrieved_at": "2026-12-14T18:53:14+00:00"
+        },
+        {
+          "posting_id": "6002220974",
+          "values": {
+            "title": "Data Analyst",
+            "company": "Target",
+            "created": "2026-12-13T12:48:43Z"
+          },
+          "source_url": "https://www.adzuna.in/details/6002220974",
+          "retrieved_at": "2026-12-14T18:53:14+00:00"
+        },
+        {
+          "posting_id": "6003338825",
+          "values": {
+            "title": "Business Analyst Support, IES Titan",
+            "company": "Amazon",
+            "created": "2026-12-14T12:45:00Z"
+          },
+          "source_url": "https://www.adzuna.in/details/6003338825",
+          "retrieved_at": "2026-12-14T18:53:58+00:00"
+        }
+      ]
+    },
+    "demand.recent_30d": {
+      "subject": "relevant postings created in the last 30 days",
+      "kind": "count",
+      "value": 58.0,
+      "unit": "postings",
+      "numerator": 58,
+      "denominator": 77,
+      "method": "age = run_date (2026-12-14) - created",
+      "confidence": "High",
+      "excluded": {},
+      "supporting": [
+        {
+          "posting_id": "5967963685",
+          "values": {
+            "created": "2026-11-16T22:06:25Z"
+          },
+          "source_url": "https://www.adzuna.in/details/5967963685",
+          "retrieved_at": "2026-12-14T18:53:39+00:00"
+        },
+        {
+          "posting_id": "5967974292",
+          "values": {
+            "created": "2026-11-16T22:16:20Z"
+          },
+          "source_url": "https://www.adzuna.in/details/5967974292",
+          "retrieved_at": "2026-12-14T18:53:15+00:00"
+        },
+        {
+          "posting_id": "5969568911",
+          "values": {
+            "created": "2026-11-18T06:48:50Z"
+          },
+          "source_url": "https://www.adzuna.in/details/5969568911",
+          "retrieved_at": "2026-12-14T18:53:15+00:00"
+        },
+        {
+          "posting_id": "5969967237",
+          "values": {
+            "created": "2026-11-18T12:36:14Z"
+          },
+          "source_url": "https://www.adzuna.in/details/5969967237",
+          "retrieved_at": "2026-12-14T18:53:39+00:00"
+        },
+        {
+          "posting_id": "5970531286",
+          "values": {
+            "created": "2026-11-18T22:11:44Z"
+          },
+          "source_url": "https://www.adzuna.in/details/5970531286",
+          "retrieved_at": "2026-12-14T18:53:15+00:00"
+        },
+        {
+          "posting_id": "5970540866",
+          "values": {
+            "created": "2026-11-18T22:19:29Z"
+          },
+          "source_url": "https://www.adzuna.in/details/5970540866",
+          "retrieved_at": "2026-12-14T18:53:39+00:00"
+        },
+        {
+          "posting_id": "5972370915",
+          "values": {
+            "created": "2026-11-20T09:33:51Z"
+          },
+          "source_url": "https://www.adzuna.in/details/5972370915",
+          "retrieved_at": "2026-12-14T18:53:15+00:00"
+        },
+        {
+          "posting_id": "5972408749",
+          "values": {
+            "created": "2026-11-20T09:41:04Z"
+          },
+          "source_url": "https://www.adzuna.in/details/5972408749",
+          "retrieved_at": "2026-12-14T18:53:15+00:00"
+        },
+        {
+          "posting_id": "5972595057",
+          "values": {
+            "created": "2026-11-20T12:35:39Z"
+          },
+          "source_url": "https://www.adzuna.in/details/5972595057",
+          "retrieved_at": "2026-12-14T18:53:15+00:00"
+        },
+        {
+          "posting_id": "5973090724",
+          "values": {
+            "created": "2026-11-20T22:18:01Z"
+          },
+          "source_url": "https://www.adzuna.in/details/5973090724",
+          "retrieved_at": "2026-12-14T18:53:39+00:00"
+        },
+        {
+          "posting_id": "5973111570",
+          "values": {
+            "created": "2026-11-20T22:34:58Z"
+          },
+          "source_url": "https://www.adzuna.in/details/5973111570",
+          "retrieved_at": "2026-12-14T18:53:15+00:00"
+        },
+        {
+          "posting_id": "5973688210",
+          "values": {
+            "created": "2026-11-21T12:34:40Z"
+          },
+          "source_url": "https://www.adzuna.in/details/5973688210",
+          "retrieved_at": "2026-12-14T18:53:39+00:00"
+        },
+        {
+          "posting_id": "5975254354",
+          "values": {
+            "created": "2026-11-22T22:25:15Z"
+          },
+          "source_url": "https://www.adzuna.in/details/5975254354",
+          "retrieved_at": "2026-12-14T18:53:14+00:00"
+        },
+        {
+          "posting_id": "5977501417",
+          "values": {
+            "created": "2026-11-25T00:58:15Z"
+          },
+          "source_url": "https://www.adzuna.in/details/5977501417",
+          "retrieved_at": "2026-12-14T18:53:39+00:00"
+        },
+        {
+          "posting_id": "5979231708",
+          "values": {
+            "created": "2026-11-26T12:37:36Z"
+          },
+          "source_url": "https://www.adzuna.in/details/5979231708",
+          "retrieved_at": "2026-12-14T18:53:39+00:00"
+        },
+        {
+          "posting_id": "5979238099",
+          "values": {
+            "created": "2026-11-26T12:42:37Z"
+          },
+          "source_url": "https://www.adzuna.in/details/5979238099",
+          "retrieved_at": "2026-12-14T18:53:14+00:00"
+        },
+        {
+          "posting_id": "5982300432",
+          "values": {
+            "created": "2026-11-29T09:41:51Z"
+          },
+          "source_url": "https://www.adzuna.in/details/5982300432",
+          "retrieved_at": "2026-12-14T18:53:14+00:00"
+        },
+        {
+          "posting_id": "5983333533",
+          "values": {
+            "created": "2026-11-30T18:17:20Z"
+          },
+          "source_url": "https://www.adzuna.in/details/5983333533",
+          "retrieved_at": "2026-12-14T18:53:14+00:00"
+        },
+        {
+          "posting_id": "5983734064",
+          "values": {
+            "created": "2026-12-01T07:05:49Z"
+          },
+          "source_url": "https://www.adzuna.in/details/5983734064",
+          "retrieved_at": "2026-12-14T18:53:14+00:00"
+        },
+        {
+          "posting_id": "5984617951",
+          "values": {
+            "created": "2026-12-01T18:25:21Z"
+          },
+          "source_url": "https://www.adzuna.in/details/5984617951",
+          "retrieved_at": "2026-12-14T18:53:39+00:00"
+        },
+        {
+          "posting_id": "5984919007",
+          "values": {
+            "created": "2026-12-01T22:41:19Z"
+          },
+          "source_url": "https://www.adzuna.in/details/5984919007",
+          "retrieved_at": "2026-12-14T18:53:14+00:00"
+        },
+        {
+          "posting_id": "5986177203",
+          "values": {
+            "created": "2026-12-02T18:18:10Z"
+          },
+          "source_url": "https://www.adzuna.in/details/5986177203",
+          "retrieved_at": "2026-12-14T18:53:14+00:00"
+        },
+        {
+          "posting_id": "5987233012",
+          "values": {
+            "created": "2026-12-03T09:40:21Z"
+          },
+          "source_url": "https://www.adzuna.in/details/5987233012",
+          "retrieved_at": "2026-12-14T18:53:14+00:00"
+        },
+        {
+          "posting_id": "5987239980",
+          "values": {
+            "created": "2026-12-03T09:43:44Z"
+          },
+          "source_url": "https://www.adzuna.in/details/5987239980",
+          "retrieved_at": "2026-12-14T18:53:14+00:00"
+        },
+        {
+          "posting_id": "5987462482",
+          "values": {
+            "created": "2026-12-03T12:43:48Z"
+          },
+          "source_url": "https://www.adzuna.in/details/5987462482",
+          "retrieved_at": "2026-12-14T18:53:14+00:00"
+        },
+        {
+          "posting_id": "5988869388",
+          "values": {
+            "created": "2026-12-04T07:24:41Z"
+          },
+          "source_url": "https://www.adzuna.in/details/5988869388",
+          "retrieved_at": "2026-12-14T18:53:14+00:00"
+        },
+        {
+          "posting_id": "5988869393",
+          "values": {
+            "created": "2026-12-04T07:24:41Z"
+          },
+          "source_url": "https://www.adzuna.in/details/5988869393",
+          "retrieved_at": "2026-12-14T18:53:14+00:00"
+        },
+        {
+          "posting_id": "5989225268",
+          "values": {
+            "created": "2026-12-04T12:44:36Z"
+          },
+          "source_url": "https://www.adzuna.in/details/5989225268",
+          "retrieved_at": "2026-12-14T18:53:39+00:00"
+        },
+        {
+          "posting_id": "5989783492",
+          "values": {
+            "created": "2026-12-04T22:07:50Z"
+          },
+          "source_url": "https://www.adzuna.in/details/5989783492",
+          "retrieved_at": "2026-12-14T18:53:14+00:00"
+        },
+        {
+          "posting_id": "5989799311",
+          "values": {
+            "created": "2026-12-04T22:18:57Z"
+          },
+          "source_url": "https://www.adzuna.in/details/5989799311",
+          "retrieved_at": "2026-12-14T18:53:39+00:00"
+        },
+        {
+          "posting_id": "5990723811",
+          "values": {
+            "created": "2026-12-05T12:41:12Z"
+          },
+          "source_url": "https://www.adzuna.in/details/5990723811",
+          "retrieved_at": "2026-12-14T18:53:14+00:00"
+        },
+        {
+          "posting_id": "5991319463",
+          "values": {
+            "created": "2026-12-05T22:11:21Z"
+          },
+          "source_url": "https://www.adzuna.in/details/5991319463",
+          "retrieved_at": "2026-12-14T18:53:14+00:00"
+        },
+        {
+          "posting_id": "5991326024",
+          "values": {
+            "created": "2026-12-05T22:16:38Z"
+          },
+          "source_url": "https://www.adzuna.in/details/5991326024",
+          "retrieved_at": "2026-12-14T18:53:39+00:00"
+        },
+        {
+          "posting_id": "5993356835",
+          "values": {
+            "created": "2026-12-07T18:20:57Z"
+          },
+          "source_url": "https://www.adzuna.in/details/5993356835",
+          "retrieved_at": "2026-12-14T18:53:14+00:00"
+        },
+        {
+          "posting_id": "5994272064",
+          "values": {
+            "created": "2026-12-08T12:45:59Z"
+          },
+          "source_url": "https://www.adzuna.in/details/5994272064",
+          "retrieved_at": "2026-12-14T18:53:14+00:00"
+        },
+        {
+          "posting_id": "5994548741",
+          "values": {
+            "created": "2026-12-08T18:22:15Z"
+          },
+          "source_url": "https://www.adzuna.in/details/5994548741",
+          "retrieved_at": "2026-12-14T18:53:14+00:00"
+        },
+        {
+          "posting_id": "5995666089",
+          "values": {
+            "created": "2026-12-09T12:44:10Z"
+          },
+          "source_url": "https://www.adzuna.in/details/5995666089",
+          "retrieved_at": "2026-12-14T18:53:14+00:00"
+        },
+        {
+          "posting_id": "5996252513",
+          "values": {
+            "created": "2026-12-09T22:13:58Z"
+          },
+          "source_url": "https://www.adzuna.in/details/5996252513",
+          "retrieved_at": "2026-12-14T18:53:14+00:00"
+        },
+        {
+          "posting_id": "5996255177",
+          "values": {
+            "created": "2026-12-09T22:16:01Z"
+          },
+          "source_url": "https://www.adzuna.in/details/5996255177",
+          "retrieved_at": "2026-12-14T18:53:14+00:00"
+        },
+        {
+          "posting_id": "5996767200",
+          "values": {
+            "created": "2026-12-10T07:20:23Z"
+          },
+          "source_url": "https://www.adzuna.in/details/5996767200",
+          "retrieved_at": "2026-12-14T18:53:14+00:00"
+        },
+        {
+          "posting_id": "5997996462",
+          "values": {
+            "created": "2026-12-10T20:50:04Z"
+          },
+          "source_url": "https://www.adzuna.in/details/5997996462",
+          "retrieved_at": "2026-12-14T18:53:14+00:00"
+        },
+        {
+          "posting_id": "5998138358",
+          "values": {
+            "created": "2026-12-10T22:28:12Z"
+          },
+          "source_url": "https://www.adzuna.in/details/5998138358",
+          "retrieved_at": "2026-12-14T18:54:04+00:00"
+        },
+        {
+          "posting_id": "5998156198",
+          "values": {
+            "created": "2026-12-10T22:34:45Z"
+          },
+          "source_url": "https://www.adzuna.in/details/5998156198",
+          "retrieved_at": "2026-12-14T18:54:04+00:00"
+        },
+        {
+          "posting_id": "5998961149",
+          "values": {
+            "created": "2026-12-11T09:49:40Z"
+          },
+          "source_url": "https://www.adzuna.in/details/5998961149",
+          "retrieved_at": "2026-12-14T18:54:04+00:00"
+        },
+        {
+          "posting_id": "5998961300",
+          "values": {
+            "created": "2026-12-11T09:49:41Z"
+          },
+          "source_url": "https://www.adzuna.in/details/5998961300",
+          "retrieved_at": "2026-12-14T18:54:04+00:00"
+        },
+        {
+          "posting_id": "5999003961",
+          "values": {
+            "created": "2026-12-11T10:29:15Z"
+          },
+          "source_url": "https://www.adzuna.in/details/5999003961",
+          "retrieved_at": "2026-12-14T18:54:04+00:00"
+        },
+        {
+          "posting_id": "6000799289",
+          "values": {
+            "created": "2026-12-12T12:45:27Z"
+          },
+          "source_url": "https://www.adzuna.in/details/6000799289",
+          "retrieved_at": "2026-12-14T18:54:00+00:00"
+        },
+        {
+          "posting_id": "6000804540",
+          "values": {
+            "created": "2026-12-12T12:46:12Z"
+          },
+          "source_url": "https://www.adzuna.in/details/6000804540",
+          "retrieved_at": "2026-12-14T18:53:14+00:00"
+        },
+        {
+          "posting_id": "6000805227",
+          "values": {
+            "created": "2026-12-12T12:46:17Z"
+          },
+          "source_url": "https://www.adzuna.in/details/6000805227",
+          "retrieved_at": "2026-12-14T18:53:14+00:00"
+        },
+        {
+          "posting_id": "6001429083",
+          "values": {
+            "created": "2026-12-12T22:10:19Z"
+          },
+          "source_url": "https://www.adzuna.in/details/6001429083",
+          "retrieved_at": "2026-12-14T18:53:14+00:00"
+        },
+        {
+          "posting_id": "6001440839",
+          "values": {
+            "created": "2026-12-12T22:18:23Z"
+          },
+          "source_url": "https://www.adzuna.in/details/6001440839",
+          "retrieved_at": "2026-12-14T18:53:39+00:00"
+        },
+        {
+          "posting_id": "6001443804",
+          "values": {
+            "created": "2026-12-12T22:20:25Z"
+          },
+          "source_url": "https://www.adzuna.in/details/6001443804",
+          "retrieved_at": "2026-12-14T18:54:00+00:00"
+        },
+        {
+          "posting_id": "6001459846",
+          "values": {
+            "created": "2026-12-12T22:32:07Z"
+          },
+          "source_url": "https://www.adzuna.in/details/6001459846",
+          "retrieved_at": "2026-12-14T18:54:00+00:00"
+        },
+        {
+          "posting_id": "6001461608",
+          "values": {
+            "created": "2026-12-12T22:34:04Z"
+          },
+          "source_url": "https://www.adzuna.in/details/6001461608",
+          "retrieved_at": "2026-12-14T18:53:14+00:00"
+        },
+        {
+          "posting_id": "6002218535",
+          "values": {
+            "created": "2026-12-13T12:44:57Z"
+          },
+          "source_url": "https://www.adzuna.in/details/6002218535",
+          "retrieved_at": "2026-12-14T18:54:00+00:00"
+        },
+        {
+          "posting_id": "6002218969",
+          "values": {
+            "created": "2026-12-13T12:45:28Z"
+          },
+          "source_url": "https://www.adzuna.in/details/6002218969",
+          "retrieved_at": "2026-12-14T18:53:14+00:00"
+        },
+        {
+          "posting_id": "6002220974",
+          "values": {
+            "created": "2026-12-13T12:48:43Z"
+          },
+          "source_url": "https://www.adzuna.in/details/6002220974",
+          "retrieved_at": "2026-12-14T18:53:14+00:00"
+        },
+        {
+          "posting_id": "6003338825",
+          "values": {
+            "created": "2026-12-14T12:45:00Z"
+          },
+          "source_url": "https://www.adzuna.in/details/6003338825",
+          "retrieved_at": "2026-12-14T18:53:58+00:00"
+        }
+      ]
+    },
+    "demand.older_31_60d": {
+      "subject": "relevant postings created 31-60 days ago",
+      "kind": "count",
+      "value": 19.0,
+      "unit": "postings",
+      "numerator": 19,
+      "denominator": 77,
+      "method": "age = run_date (2026-12-14) - created",
+      "confidence": "High",
+      "excluded": {},
+      "supporting": [
+        {
+          "posting_id": "5930114568",
+          "values": {
+            "created": "2026-10-16T11:32:08Z"
+          },
+          "source_url": "https://www.adzuna.in/details/5930114568",
+          "retrieved_at": "2026-12-14T18:53:57+00:00"
+        },
+        {
+          "posting_id": "5931482054",
+          "values": {
+            "created": "2026-10-17T07:55:28Z"
+          },
+          "source_url": "https://www.adzuna.in/details/5931482054",
+          "retrieved_at": "2026-12-14T18:53:57+00:00"
+        },
+        {
+          "posting_id": "5931827287",
+          "values": {
+            "created": "2026-10-17T12:53:41Z"
+          },
+          "source_url": "https://www.adzuna.in/details/5931827287",
+          "retrieved_at": "2026-12-14T18:53:57+00:00"
+        },
+        {
+          "posting_id": "5932384734",
+          "values": {
+            "created": "2026-10-17T21:35:24Z"
+          },
+          "source_url": "https://www.adzuna.in/details/5932384734",
+          "retrieved_at": "2026-12-14T18:53:57+00:00"
+        },
+        {
+          "posting_id": "5935580888",
+          "values": {
+            "created": "2026-10-20T22:06:33Z"
+          },
+          "source_url": "https://www.adzuna.in/details/5935580888",
+          "retrieved_at": "2026-12-14T18:53:57+00:00"
+        },
+        {
+          "posting_id": "5936315371",
+          "values": {
+            "created": "2026-10-21T11:33:35Z"
+          },
+          "source_url": "https://www.adzuna.in/details/5936315371",
+          "retrieved_at": "2026-12-14T18:53:57+00:00"
+        },
+        {
+          "posting_id": "5939439819",
+          "values": {
+            "created": "2026-10-23T21:25:49Z"
+          },
+          "source_url": "https://www.adzuna.in/details/5939439819",
+          "retrieved_at": "2026-12-14T18:53:57+00:00"
+        },
+        {
+          "posting_id": "5945911691",
+          "values": {
+            "created": "2026-10-29T21:29:28Z"
+          },
+          "source_url": "https://www.adzuna.in/details/5945911691",
+          "retrieved_at": "2026-12-14T18:53:57+00:00"
+        },
+        {
+          "posting_id": "5953983084",
+          "values": {
+            "created": "2026-11-05T13:33:33Z"
+          },
+          "source_url": "https://www.adzuna.in/details/5953983084",
+          "retrieved_at": "2026-12-14T18:53:57+00:00"
+        },
+        {
+          "posting_id": "5955041425",
+          "values": {
+            "created": "2026-11-06T08:53:55Z"
+          },
+          "source_url": "https://www.adzuna.in/details/5955041425",
+          "retrieved_at": "2026-12-14T18:53:57+00:00"
+        },
+        {
+          "posting_id": "5956638570",
+          "values": {
+            "created": "2026-11-07T13:39:09Z"
+          },
+          "source_url": "https://www.adzuna.in/details/5956638570",
+          "retrieved_at": "2026-12-14T18:53:57+00:00"
+        },
+        {
+          "posting_id": "5957706366",
+          "values": {
+            "created": "2026-11-08T10:48:31Z"
+          },
+          "source_url": "https://www.adzuna.in/details/5957706366",
+          "retrieved_at": "2026-12-14T18:53:57+00:00"
+        },
+        {
+          "posting_id": "5960011073",
+          "values": {
+            "created": "2026-11-10T12:25:28Z"
+          },
+          "source_url": "https://www.adzuna.in/details/5960011073",
+          "retrieved_at": "2026-12-14T18:53:57+00:00"
+        },
+        {
+          "posting_id": "5963084588",
+          "values": {
+            "created": "2026-11-12T18:32:49Z"
+          },
+          "source_url": "https://www.adzuna.in/details/5963084588",
+          "retrieved_at": "2026-12-14T18:53:57+00:00"
+        },
+        {
+          "posting_id": "5963463980",
+          "values": {
+            "created": "2026-11-12T22:20:31Z"
+          },
+          "source_url": "https://www.adzuna.in/details/5963463980",
+          "retrieved_at": "2026-12-14T18:53:57+00:00"
+        },
+        {
+          "posting_id": "5964494066",
+          "values": {
+            "created": "2026-11-13T18:33:17Z"
+          },
+          "source_url": "https://www.adzuna.in/details/5964494066",
+          "retrieved_at": "2026-12-14T18:53:57+00:00"
+        },
+        {
+          "posting_id": "5964769841",
+          "values": {
+            "created": "2026-11-13T22:16:30Z"
+          },
+          "source_url": "https://www.adzuna.in/details/5964769841",
+          "retrieved_at": "2026-12-14T18:53:57+00:00"
+        },
+        {
+          "posting_id": "5964774530",
+          "values": {
+            "created": "2026-11-13T22:20:16Z"
+          },
+          "source_url": "https://www.adzuna.in/details/5964774530",
+          "retrieved_at": "2026-12-14T18:53:57+00:00"
+        },
+        {
+          "posting_id": "5964782207",
+          "values": {
+            "created": "2026-11-13T22:28:07Z"
+          },
+          "source_url": "https://www.adzuna.in/details/5964782207",
+          "retrieved_at": "2026-12-14T18:53:57+00:00"
+        }
+      ]
+    },
+    "demand.unknown_date": {
+      "subject": "relevant postings with no creation date",
+      "kind": "count",
+      "value": 0.0,
+      "unit": "postings",
+      "numerator": 0,
+      "denominator": 77,
+      "method": "age = run_date (2026-12-14) - created",
+      "confidence": "High",
+      "excluded": {},
+      "supporting": []
+    },
+    "demand.distinct_employers": {
+      "subject": "distinct employers",
+      "kind": "count",
+      "value": 60.0,
+      "unit": "employers",
+      "numerator": 60,
+      "denominator": 77,
+      "method": "distinct normalised company names among relevant postings with a known company",
+      "confidence": "High",
+      "excluded": {},
+      "supporting": [
+        {
+          "posting_id": "5972595057",
+          "values": {
+            "employer": "3M"
+          },
+          "source_url": "https://www.adzuna.in/details/5972595057",
+          "retrieved_at": "2026-12-14T18:53:15+00:00"
+        },
+        {
+          "posting_id": "5994548741",
+          "values": {
+            "employer": "7-Eleven Global Solution Center \u2013 India"
+          },
+          "source_url": "https://www.adzuna.in/details/5994548741",
+          "retrieved_at": "2026-12-14T18:53:14+00:00"
+        },
+        {
+          "posting_id": "5972408749",
+          "values": {
+            "employer": "Aditi Tech Consulting Private Limited"
+          },
+          "source_url": "https://www.adzuna.in/details/5972408749",
+          "retrieved_at": "2026-12-14T18:53:15+00:00"
+        },
+        {
+          "posting_id": "5977501417",
+          "values": {
+            "employer": "Allegis Global Solutions"
+          },
+          "source_url": "https://www.adzuna.in/details/5977501417",
+          "retrieved_at": "2026-12-14T18:53:39+00:00"
+        },
+        {
+          "posting_id": "5979231708",
+          "values": {
+            "employer": "Allegis Global Solutions"
+          },
+          "source_url": "https://www.adzuna.in/details/5979231708",
+          "retrieved_at": "2026-12-14T18:53:39+00:00"
+        },
+        {
+          "posting_id": "6002218535",
+          "values": {
+            "employer": "Amazon"
+          },
+          "source_url": "https://www.adzuna.in/details/6002218535",
+          "retrieved_at": "2026-12-14T18:54:00+00:00"
+        },
+        {
+          "posting_id": "6003338825",
+          "values": {
+            "employer": "Amazon"
+          },
+          "source_url": "https://www.adzuna.in/details/6003338825",
+          "retrieved_at": "2026-12-14T18:53:58+00:00"
+        },
+        {
+          "posting_id": "5984617951",
+          "values": {
+            "employer": "Apna"
+          },
+          "source_url": "https://www.adzuna.in/details/5984617951",
+          "retrieved_at": "2026-12-14T18:53:39+00:00"
+        },
+        {
+          "posting_id": "5956638570",
+          "values": {
+            "employer": "Aqilea"
+          },
+          "source_url": "https://www.adzuna.in/details/5956638570",
+          "retrieved_at": "2026-12-14T18:53:57+00:00"
+        },
+        {
+          "posting_id": "5987239980",
+          "values": {
+            "employer": "ascendion"
+          },
+          "source_url": "https://www.adzuna.in/details/5987239980",
+          "retrieved_at": "2026-12-14T18:53:14+00:00"
+        },
+        {
+          "posting_id": "6001440839",
+          "values": {
+            "employer": "Avnet"
+          },
+          "source_url": "https://www.adzuna.in/details/6001440839",
+          "retrieved_at": "2026-12-14T18:53:39+00:00"
+        },
+        {
+          "posting_id": "5969967237",
+          "values": {
+            "employer": "Cisco"
+          },
+          "source_url": "https://www.adzuna.in/details/5969967237",
+          "retrieved_at": "2026-12-14T18:53:39+00:00"
+        },
+        {
+          "posting_id": "6001461608",
+          "values": {
+            "employer": "Cisco"
+          },
+          "source_url": "https://www.adzuna.in/details/6001461608",
+          "retrieved_at": "2026-12-14T18:53:14+00:00"
+        },
+        {
+          "posting_id": "6002218969",
+          "values": {
+            "employer": "Cisco"
+          },
+          "source_url": "https://www.adzuna.in/details/6002218969",
+          "retrieved_at": "2026-12-14T18:53:14+00:00"
+        },
+        {
+          "posting_id": "5936315371",
+          "values": {
+            "employer": "Citigroup"
+          },
+          "source_url": "https://www.adzuna.in/details/5936315371",
+          "retrieved_at": "2026-12-14T18:53:57+00:00"
+        },
+        {
+          "posting_id": "5931827287",
+          "values": {
+            "employer": "Cross Border Talents"
+          },
+          "source_url": "https://www.adzuna.in/details/5931827287",
+          "retrieved_at": "2026-12-14T18:53:57+00:00"
+        },
+        {
+          "posting_id": "5996255177",
+          "values": {
+            "employer": "Cushman & Wakefield"
+          },
+          "source_url": "https://www.adzuna.in/details/5996255177",
+          "retrieved_at": "2026-12-14T18:53:14+00:00"
+        },
+        {
+          "posting_id": "5998156198",
+          "values": {
+            "employer": "Cushman & Wakefield"
+          },
+          "source_url": "https://www.adzuna.in/details/5998156198",
+          "retrieved_at": "2026-12-14T18:54:04+00:00"
+        },
+        {
+          "posting_id": "5995666089",
+          "values": {
+            "employer": "Danaher Corporation"
+          },
+          "source_url": "https://www.adzuna.in/details/5995666089",
+          "retrieved_at": "2026-12-14T18:53:14+00:00"
+        },
+        {
+          "posting_id": "5991326024",
+          "values": {
+            "employer": "eBay"
+          },
+          "source_url": "https://www.adzuna.in/details/5991326024",
+          "retrieved_at": "2026-12-14T18:53:39+00:00"
+        },
+        {
+          "posting_id": "5990723811",
+          "values": {
+            "employer": "Epsilon"
+          },
+          "source_url": "https://www.adzuna.in/details/5990723811",
+          "retrieved_at": "2026-12-14T18:53:14+00:00"
+        },
+        {
+          "posting_id": "5945911691",
+          "values": {
+            "employer": "Ethos Life"
+          },
+          "source_url": "https://www.adzuna.in/details/5945911691",
+          "retrieved_at": "2026-12-14T18:53:57+00:00"
+        },
+        {
+          "posting_id": "5969568911",
+          "values": {
+            "employer": "Eurofins GSC IT DC"
+          },
+          "source_url": "https://www.adzuna.in/details/5969568911",
+          "retrieved_at": "2026-12-14T18:53:15+00:00"
+        },
+        {
+          "posting_id": "5988869388",
+          "values": {
+            "employer": "Eurofins GSC IT DC"
+          },
+          "source_url": "https://www.adzuna.in/details/5988869388",
+          "retrieved_at": "2026-12-14T18:53:14+00:00"
+        },
+        {
+          "posting_id": "5988869393",
+          "values": {
+            "employer": "Eurofins GSC IT DC"
+          },
+          "source_url": "https://www.adzuna.in/details/5988869393",
+          "retrieved_at": "2026-12-14T18:53:14+00:00"
+        },
+        {
+          "posting_id": "5986177203",
+          "values": {
+            "employer": "Euromonitor"
+          },
+          "source_url": "https://www.adzuna.in/details/5986177203",
+          "retrieved_at": "2026-12-14T18:53:14+00:00"
+        },
+        {
+          "posting_id": "5993356835",
+          "values": {
+            "employer": "Euromonitor"
+          },
+          "source_url": "https://www.adzuna.in/details/5993356835",
+          "retrieved_at": "2026-12-14T18:53:14+00:00"
+        },
+        {
+          "posting_id": "5964774530",
+          "values": {
+            "employer": "Fam"
+          },
+          "source_url": "https://www.adzuna.in/details/5964774530",
+          "retrieved_at": "2026-12-14T18:53:57+00:00"
+        },
+        {
+          "posting_id": "6001429083",
+          "values": {
+            "employer": "Future Standard"
+          },
+          "source_url": "https://www.adzuna.in/details/6001429083",
+          "retrieved_at": "2026-12-14T18:53:14+00:00"
+        },
+        {
+          "posting_id": "5935580888",
+          "values": {
+            "employer": "GE Vernova"
+          },
+          "source_url": "https://www.adzuna.in/details/5935580888",
+          "retrieved_at": "2026-12-14T18:53:57+00:00"
+        },
+        {
+          "posting_id": "6000799289",
+          "values": {
+            "employer": "Google"
+          },
+          "source_url": "https://www.adzuna.in/details/6000799289",
+          "retrieved_at": "2026-12-14T18:54:00+00:00"
+        },
+        {
+          "posting_id": "6001459846",
+          "values": {
+            "employer": "Google"
+          },
+          "source_url": "https://www.adzuna.in/details/6001459846",
+          "retrieved_at": "2026-12-14T18:54:00+00:00"
+        },
+        {
+          "posting_id": "5972370915",
+          "values": {
+            "employer": "Gururo"
+          },
+          "source_url": "https://www.adzuna.in/details/5972370915",
+          "retrieved_at": "2026-12-14T18:53:15+00:00"
+        },
+        {
+          "posting_id": "5963084588",
+          "values": {
+            "employer": "HyrHub"
+          },
+          "source_url": "https://www.adzuna.in/details/5963084588",
+          "retrieved_at": "2026-12-14T18:53:57+00:00"
+        },
+        {
+          "posting_id": "5964494066",
+          "values": {
+            "employer": "HyrHub"
+          },
+          "source_url": "https://www.adzuna.in/details/5964494066",
+          "retrieved_at": "2026-12-14T18:53:57+00:00"
+        },
+        {
+          "posting_id": "5982300432",
+          "values": {
+            "employer": "IBM"
+          },
+          "source_url": "https://www.adzuna.in/details/5982300432",
+          "retrieved_at": "2026-12-14T18:53:14+00:00"
+        },
+        {
+          "posting_id": "5989783492",
+          "values": {
+            "employer": "India\u2019s first online school"
+          },
+          "source_url": "https://www.adzuna.in/details/5989783492",
+          "retrieved_at": "2026-12-14T18:53:14+00:00"
+        },
+        {
+          "posting_id": "6000804540",
+          "values": {
+            "employer": "Insight Global"
+          },
+          "source_url": "https://www.adzuna.in/details/6000804540",
+          "retrieved_at": "2026-12-14T18:53:14+00:00"
+        },
+        {
+          "posting_id": "5989225268",
+          "values": {
+            "employer": "J&J Family of Companies"
+          },
+          "source_url": "https://www.adzuna.in/details/5989225268",
+          "retrieved_at": "2026-12-14T18:53:39+00:00"
+        },
+        {
+          "posting_id": "5989799311",
+          "values": {
+            "employer": "Johnson & Johnson"
+          },
+          "source_url": "https://www.adzuna.in/details/5989799311",
+          "retrieved_at": "2026-12-14T18:53:39+00:00"
+        },
+        {
+          "posting_id": "5960011073",
+          "values": {
+            "employer": "Kroger Capability Center"
+          },
+          "source_url": "https://www.adzuna.in/details/5960011073",
+          "retrieved_at": "2026-12-14T18:53:57+00:00"
+        },
+        {
+          "posting_id": "6000805227",
+          "values": {
+            "employer": "Kyndryl"
+          },
+          "source_url": "https://www.adzuna.in/details/6000805227",
+          "retrieved_at": "2026-12-14T18:53:14+00:00"
+        },
+        {
+          "posting_id": "5931482054",
+          "values": {
+            "employer": "Livec Staffing Services Private Limited"
+          },
+          "source_url": "https://www.adzuna.in/details/5931482054",
+          "retrieved_at": "2026-12-14T18:53:57+00:00"
+        },
+        {
+          "posting_id": "5967963685",
+          "values": {
+            "employer": "Lowe's Home Centers"
+          },
+          "source_url": "https://www.adzuna.in/details/5967963685",
+          "retrieved_at": "2026-12-14T18:53:39+00:00"
+        },
+        {
+          "posting_id": "5975254354",
+          "values": {
+            "employer": "Lukka"
+          },
+          "source_url": "https://www.adzuna.in/details/5975254354",
+          "retrieved_at": "2026-12-14T18:53:14+00:00"
+        },
+        {
+          "posting_id": "5957706366",
+          "values": {
+            "employer": "Luxoft India Llp"
+          },
+          "source_url": "https://www.adzuna.in/details/5957706366",
+          "retrieved_at": "2026-12-14T18:53:57+00:00"
+        },
+        {
+          "posting_id": "5932384734",
+          "values": {
+            "employer": "MiQ"
+          },
+          "source_url": "https://www.adzuna.in/details/5932384734",
+          "retrieved_at": "2026-12-14T18:53:57+00:00"
+        },
+        {
+          "posting_id": "5996252513",
+          "values": {
+            "employer": "MiQ"
+          },
+          "source_url": "https://www.adzuna.in/details/5996252513",
+          "retrieved_at": "2026-12-14T18:53:14+00:00"
+        },
+        {
+          "posting_id": "5970531286",
+          "values": {
+            "employer": "Noora Health"
+          },
+          "source_url": "https://www.adzuna.in/details/5970531286",
+          "retrieved_at": "2026-12-14T18:53:15+00:00"
+        },
+        {
+          "posting_id": "6001443804",
+          "values": {
+            "employer": "Olyv"
+          },
+          "source_url": "https://www.adzuna.in/details/6001443804",
+          "retrieved_at": "2026-12-14T18:54:00+00:00"
+        },
+        {
+          "posting_id": "5991319463",
+          "values": {
+            "employer": "Paytm"
+          },
+          "source_url": "https://www.adzuna.in/details/5991319463",
+          "retrieved_at": "2026-12-14T18:53:14+00:00"
+        },
+        {
+          "posting_id": "5953983084",
+          "values": {
+            "employer": "PrimeTalentBridge"
+          },
+          "source_url": "https://www.adzuna.in/details/5953983084",
+          "retrieved_at": "2026-12-14T18:53:57+00:00"
+        },
+        {
+          "posting_id": "5930114568",
+          "values": {
+            "employer": "RELX INC"
+          },
+          "source_url": "https://www.adzuna.in/details/5930114568",
+          "retrieved_at": "2026-12-14T18:53:57+00:00"
+        },
+        {
+          "posting_id": "5955041425",
+          "values": {
+            "employer": "Rentomojo"
+          },
+          "source_url": "https://www.adzuna.in/details/5955041425",
+          "retrieved_at": "2026-12-14T18:53:57+00:00"
+        },
+        {
+          "posting_id": "5939439819",
+          "values": {
+            "employer": "Revantage"
+          },
+          "source_url": "https://www.adzuna.in/details/5939439819",
+          "retrieved_at": "2026-12-14T18:53:57+00:00"
+        },
+        {
+          "posting_id": "5964769841",
+          "values": {
+            "employer": "Revantage"
+          },
+          "source_url": "https://www.adzuna.in/details/5964769841",
+          "retrieved_at": "2026-12-14T18:53:57+00:00"
+        },
+        {
+          "posting_id": "5963463980",
+          "values": {
+            "employer": "RGBSI"
+          },
+          "source_url": "https://www.adzuna.in/details/5963463980",
+          "retrieved_at": "2026-12-14T18:53:57+00:00"
+        },
+        {
+          "posting_id": "5973111570",
+          "values": {
+            "employer": "Rockwell Automation"
+          },
+          "source_url": "https://www.adzuna.in/details/5973111570",
+          "retrieved_at": "2026-12-14T18:53:15+00:00"
+        },
+        {
+          "posting_id": "5997996462",
+          "values": {
+            "employer": "Scripbox"
+          },
+          "source_url": "https://www.adzuna.in/details/5997996462",
+          "retrieved_at": "2026-12-14T18:53:14+00:00"
+        },
+        {
+          "posting_id": "5983734064",
+          "values": {
+            "employer": "Smiths Detection"
+          },
+          "source_url": "https://www.adzuna.in/details/5983734064",
+          "retrieved_at": "2026-12-14T18:53:14+00:00"
+        },
+        {
+          "posting_id": "5996767200",
+          "values": {
+            "employer": "Smiths Detection"
+          },
+          "source_url": "https://www.adzuna.in/details/5996767200",
+          "retrieved_at": "2026-12-14T18:53:14+00:00"
+        },
+        {
+          "posting_id": "5984919007",
+          "values": {
+            "employer": "State Street"
+          },
+          "source_url": "https://www.adzuna.in/details/5984919007",
+          "retrieved_at": "2026-12-14T18:53:14+00:00"
+        },
+        {
+          "posting_id": "5998138358",
+          "values": {
+            "employer": "State Street"
+          },
+          "source_url": "https://www.adzuna.in/details/5998138358",
+          "retrieved_at": "2026-12-14T18:54:04+00:00"
+        },
+        {
+          "posting_id": "5964782207",
+          "values": {
+            "employer": "Stripe"
+          },
+          "source_url": "https://www.adzuna.in/details/5964782207",
+          "retrieved_at": "2026-12-14T18:53:57+00:00"
+        },
+        {
+          "posting_id": "5987462482",
+          "values": {
+            "employer": "Target"
+          },
+          "source_url": "https://www.adzuna.in/details/5987462482",
+          "retrieved_at": "2026-12-14T18:53:14+00:00"
+        },
+        {
+          "posting_id": "6002220974",
+          "values": {
+            "employer": "Target"
+          },
+          "source_url": "https://www.adzuna.in/details/6002220974",
+          "retrieved_at": "2026-12-14T18:53:14+00:00"
+        },
+        {
+          "posting_id": "5994272064",
+          "values": {
+            "employer": "TE Connectivity"
+          },
+          "source_url": "https://www.adzuna.in/details/5994272064",
+          "retrieved_at": "2026-12-14T18:53:14+00:00"
+        },
+        {
+          "posting_id": "5987233012",
+          "values": {
+            "employer": "Time Hack Consulting"
+          },
+          "source_url": "https://www.adzuna.in/details/5987233012",
+          "retrieved_at": "2026-12-14T18:53:14+00:00"
+        },
+        {
+          "posting_id": "5999003961",
+          "values": {
+            "employer": "Welocity"
+          },
+          "source_url": "https://www.adzuna.in/details/5999003961",
+          "retrieved_at": "2026-12-14T18:54:04+00:00"
+        },
+        {
+          "posting_id": "5973090724",
+          "values": {
+            "employer": "Wesco"
+          },
+          "source_url": "https://www.adzuna.in/details/5973090724",
+          "retrieved_at": "2026-12-14T18:53:39+00:00"
+        },
+        {
+          "posting_id": "5973688210",
+          "values": {
+            "employer": "Wesco"
+          },
+          "source_url": "https://www.adzuna.in/details/5973688210",
+          "retrieved_at": "2026-12-14T18:53:39+00:00"
+        },
+        {
+          "posting_id": "5983333533",
+          "values": {
+            "employer": "Wipro"
+          },
+          "source_url": "https://www.adzuna.in/details/5983333533",
+          "retrieved_at": "2026-12-14T18:53:14+00:00"
+        },
+        {
+          "posting_id": "5967974292",
+          "values": {
+            "employer": "WLEN WorldJobs LLP"
+          },
+          "source_url": "https://www.adzuna.in/details/5967974292",
+          "retrieved_at": "2026-12-14T18:53:15+00:00"
+        },
+        {
+          "posting_id": "5970540866",
+          "values": {
+            "employer": "Zeta Global"
+          },
+          "source_url": "https://www.adzuna.in/details/5970540866",
+          "retrieved_at": "2026-12-14T18:53:39+00:00"
+        },
+        {
+          "posting_id": "5979238099",
+          "values": {
+            "employer": "Zimmer Biomet"
+          },
+          "source_url": "https://www.adzuna.in/details/5979238099",
+          "retrieved_at": "2026-12-14T18:53:14+00:00"
+        },
+        {
+          "posting_id": "5998961149",
+          "values": {
+            "employer": "Zorba Consulting India"
+          },
+          "source_url": "https://www.adzuna.in/details/5998961149",
+          "retrieved_at": "2026-12-14T18:54:04+00:00"
+        },
+        {
+          "posting_id": "5998961300",
+          "values": {
+            "employer": "Zorba Consulting India"
+          },
+          "source_url": "https://www.adzuna.in/details/5998961300",
+          "retrieved_at": "2026-12-14T18:54:04+00:00"
+        }
+      ]
+    },
+    "demand.top_employers": {
+      "subject": "top employers by relevant postings",
+      "kind": "employer_rank",
+      "value": 3.0,
+      "unit": "postings",
+      "numerator": 3,
+      "denominator": 77,
+      "method": "top 5 normalised employers by relevant posting count; ties broken by name",
+      "confidence": "High",
+      "excluded": {},
+      "supporting": [
+        {
+          "posting_id": "5969967237",
+          "values": {
+            "employer": "Cisco",
+            "rank": 1.0,
+            "employer_postings": 3.0
+          },
+          "source_url": "https://www.adzuna.in/details/5969967237",
+          "retrieved_at": "2026-12-14T18:53:39+00:00"
+        },
+        {
+          "posting_id": "6001461608",
+          "values": {
+            "employer": "Cisco",
+            "rank": 1.0,
+            "employer_postings": 3.0
+          },
+          "source_url": "https://www.adzuna.in/details/6001461608",
+          "retrieved_at": "2026-12-14T18:53:14+00:00"
+        },
+        {
+          "posting_id": "6002218969",
+          "values": {
+            "employer": "Cisco",
+            "rank": 1.0,
+            "employer_postings": 3.0
+          },
+          "source_url": "https://www.adzuna.in/details/6002218969",
+          "retrieved_at": "2026-12-14T18:53:14+00:00"
+        },
+        {
+          "posting_id": "5969568911",
+          "values": {
+            "employer": "Eurofins GSC IT DC",
+            "rank": 2.0,
+            "employer_postings": 3.0
+          },
+          "source_url": "https://www.adzuna.in/details/5969568911",
+          "retrieved_at": "2026-12-14T18:53:15+00:00"
+        },
+        {
+          "posting_id": "5988869388",
+          "values": {
+            "employer": "Eurofins GSC IT DC",
+            "rank": 2.0,
+            "employer_postings": 3.0
+          },
+          "source_url": "https://www.adzuna.in/details/5988869388",
+          "retrieved_at": "2026-12-14T18:53:14+00:00"
+        },
+        {
+          "posting_id": "5988869393",
+          "values": {
+            "employer": "Eurofins GSC IT DC",
+            "rank": 2.0,
+            "employer_postings": 3.0
+          },
+          "source_url": "https://www.adzuna.in/details/5988869393",
+          "retrieved_at": "2026-12-14T18:53:14+00:00"
+        },
+        {
+          "posting_id": "5977501417",
+          "values": {
+            "employer": "Allegis Global Solutions",
+            "rank": 3.0,
+            "employer_postings": 2.0
+          },
+          "source_url": "https://www.adzuna.in/details/5977501417",
+          "retrieved_at": "2026-12-14T18:53:39+00:00"
+        },
+        {
+          "posting_id": "5979231708",
+          "values": {
+            "employer": "Allegis Global Solutions",
+            "rank": 3.0,
+            "employer_postings": 2.0
+          },
+          "source_url": "https://www.adzuna.in/details/5979231708",
+          "retrieved_at": "2026-12-14T18:53:39+00:00"
+        },
+        {
+          "posting_id": "6002218535",
+          "values": {
+            "employer": "Amazon",
+            "rank": 4.0,
+            "employer_postings": 2.0
+          },
+          "source_url": "https://www.adzuna.in/details/6002218535",
+          "retrieved_at": "2026-12-14T18:54:00+00:00"
+        },
+        {
+          "posting_id": "6003338825",
+          "values": {
+            "employer": "Amazon",
+            "rank": 4.0,
+            "employer_postings": 2.0
+          },
+          "source_url": "https://www.adzuna.in/details/6003338825",
+          "retrieved_at": "2026-12-14T18:53:58+00:00"
+        },
+        {
+          "posting_id": "5996255177",
+          "values": {
+            "employer": "Cushman & Wakefield",
+            "rank": 5.0,
+            "employer_postings": 2.0
+          },
+          "source_url": "https://www.adzuna.in/details/5996255177",
+          "retrieved_at": "2026-12-14T18:53:14+00:00"
+        },
+        {
+          "posting_id": "5998156198",
+          "values": {
+            "employer": "Cushman & Wakefield",
+            "rank": 5.0,
+            "employer_postings": 2.0
+          },
+          "source_url": "https://www.adzuna.in/details/5998156198",
+          "retrieved_at": "2026-12-14T18:54:04+00:00"
+        }
+      ]
+    },
+    "demand.top_employer_share": {
+      "subject": "share of postings from the largest employer (Cisco)",
+      "kind": "share",
+      "value": 3.9,
+      "unit": "%",
+      "numerator": 3,
+      "denominator": 77,
+      "method": "postings of the largest employer / relevant postings with a known company",
+      "confidence": "High",
+      "excluded": {},
+      "supporting": [
+        {
+          "posting_id": "5969967237",
+          "values": {
+            "employer": "Cisco"
+          },
+          "source_url": "https://www.adzuna.in/details/5969967237",
+          "retrieved_at": "2026-12-14T18:53:39+00:00"
+        },
+        {
+          "posting_id": "6001461608",
+          "values": {
+            "employer": "Cisco"
+          },
+          "source_url": "https://www.adzuna.in/details/6001461608",
+          "retrieved_at": "2026-12-14T18:53:14+00:00"
+        },
+        {
+          "posting_id": "6002218969",
+          "values": {
+            "employer": "Cisco"
+          },
+          "source_url": "https://www.adzuna.in/details/6002218969",
+          "retrieved_at": "2026-12-14T18:53:14+00:00"
+        }
+      ]
+    },
+    "demand.provider_matches": {
+      "subject": "Adzuna-reported matches (unverified)",
+      "kind": "estimate",
+      "value": 60.0,
+      "unit": "postings",
+      "numerator": null,
+      "denominator": null,
+      "method": "Adzuna 'count' for round-0 title-only query what='Data Analyst' where='Bangalore' max_days_old=30; unfiltered, context only, never multiplied",
+      "confidence": "Low",
+      "excluded": {},
+      "supporting": []
+    },
+    "demand.screened": {
+      "subject": "postings screened for relevance",
+      "kind": "count",
+      "value": 343.0,
+      "unit": "postings",
+      "numerator": null,
+      "denominator": null,
+      "method": "postings fetched and classified, all rounds",
+      "confidence": "High",
+      "excluded": {},
+      "supporting": []
+    },
+    "demand.relevance_rate": {
+      "subject": "relevance rate observed in the screened round-0 sample",
+      "kind": "share",
+      "value": 60.0,
+      "unit": "%",
+      "numerator": 36,
+      "denominator": 60,
+      "method": "relevant / screened for round-0 postings; not extrapolated to unscreened pages",
+      "confidence": "High",
+      "excluded": {},
+      "supporting": []
+    },
+    "pay.disclosure_rate": {
+      "subject": "relevant postings disclosing a salary",
+      "kind": "share",
+      "value": 11.7,
+      "unit": "%",
+      "numerator": 9,
+      "denominator": 77,
+      "method": "postings with employer-disclosed salary (salary_is_predicted == False) / relevant",
+      "confidence": "High",
+      "excluded": {
+        "5930114568": "no_salary",
+        "5931482054": "no_salary",
+        "5931827287": "no_salary",
+        "5932384734": "no_salary",
+        "5935580888": "no_salary",
+        "5936315371": "no_salary",
+        "5939439819": "no_salary",
+        "5945911691": "no_salary",
+        "5953983084": "no_salary",
+        "5956638570": "no_salary",
+        "5957706366": "no_salary",
+        "5960011073": "no_salary",
+        "5963463980": "no_salary",
+        "5964769841": "no_salary",
+        "5964774530": "no_salary",
+        "5964782207": "no_salary",
+        "5967963685": "no_salary",
+        "5969568911": "no_salary",
+        "5969967237": "no_salary",
+        "5970531286": "no_salary",
+        "5970540866": "no_salary",
+        "5972370915": "no_salary",
+        "5972408749": "no_salary",
+        "5972595057": "no_salary",
+        "5973090724": "no_salary",
+        "5973111570": "no_salary",
+        "5973688210": "no_salary",
+        "5975254354": "no_salary",
+        "5977501417": "no_salary",
+        "5979231708": "no_salary",
+        "5979238099": "no_salary",
+        "5982300432": "no_salary",
+        "5983333533": "no_salary",
+        "5983734064": "no_salary",
+        "5984617951": "no_salary",
+        "5984919007": "no_salary",
+        "5986177203": "no_salary",
+        "5987239980": "no_salary",
+        "5987462482": "no_salary",
+        "5988869388": "no_salary",
+        "5988869393": "no_salary",
+        "5989225268": "no_salary",
+        "5989783492": "no_salary",
+        "5989799311": "no_salary",
+        "5990723811": "no_salary",
+        "5991319463": "no_salary",
+        "5991326024": "no_salary",
+        "5993356835": "no_salary",
+        "5994272064": "no_salary",
+        "5994548741": "no_salary",
+        "5995666089": "no_salary",
+        "5996252513": "no_salary",
+        "5996255177": "no_salary",
+        "5996767200": "no_salary",
+        "5998138358": "no_salary",
+        "5998156198": "no_salary",
+        "5999003961": "implausible_value_likely_hourly_or_monthly",
+        "6000799289": "no_salary",
+        "6000804540": "no_salary",
+        "6000805227": "no_salary",
+        "6001429083": "no_salary",
+        "6001440839": "no_salary",
+        "6001443804": "no_salary",
+        "6001459846": "no_salary",
+        "6001461608": "no_salary",
+        "6002218535": "no_salary",
+        "6002218969": "no_salary",
+        "6002220974": "no_salary",
+        "6003338825": "no_salary"
+      },
+      "supporting": [
+        {
+          "posting_id": "5955041425",
+          "values": {
+            "salary_min": 800000.0,
+            "salary_max": 1000000.0,
+            "is_predicted": false
+          },
+          "source_url": "https://www.adzuna.in/details/5955041425",
+          "retrieved_at": "2026-12-14T18:53:57+00:00"
+        },
+        {
+          "posting_id": "5963084588",
+          "values": {
+            "salary_min": 700000.0,
+            "salary_max": 1500000.0,
+            "is_predicted": false
+          },
+          "source_url": "https://www.adzuna.in/details/5963084588",
+          "retrieved_at": "2026-12-14T18:53:57+00:00"
+        },
+        {
+          "posting_id": "5964494066",
+          "values": {
+            "salary_min": 700000.0,
+            "salary_max": 1500000.0,
+            "is_predicted": false
+          },
+          "source_url": "https://www.adzuna.in/details/5964494066",
+          "retrieved_at": "2026-12-14T18:53:57+00:00"
+        },
+        {
+          "posting_id": "5967974292",
+          "values": {
+            "salary_min": 600000.0,
+            "salary_max": 600000.0,
+            "is_predicted": false
+          },
+          "source_url": "https://www.adzuna.in/details/5967974292",
+          "retrieved_at": "2026-12-14T18:53:15+00:00"
+        },
+        {
+          "posting_id": "5987233012",
+          "values": {
+            "salary_min": 1200000.0,
+            "salary_max": 2000000.0,
+            "is_predicted": false
+          },
+          "source_url": "https://www.adzuna.in/details/5987233012",
+          "retrieved_at": "2026-12-14T18:53:14+00:00"
+        },
+        {
+          "posting_id": "5997996462",
+          "values": {
+            "salary_min": 1100000.0,
+            "salary_max": 1800000.0,
+            "is_predicted": false
+          },
+          "source_url": "https://www.adzuna.in/details/5997996462",
+          "retrieved_at": "2026-12-14T18:53:14+00:00"
+        },
+        {
+          "posting_id": "5998961149",
+          "values": {
+            "salary_min": 2000000.0,
+            "salary_max": 4000000.0,
+            "is_predicted": false
+          },
+          "source_url": "https://www.adzuna.in/details/5998961149",
+          "retrieved_at": "2026-12-14T18:54:04+00:00"
+        },
+        {
+          "posting_id": "5998961300",
+          "values": {
+            "salary_min": 500000.0,
+            "salary_max": 9500000.0,
+            "is_predicted": false
+          },
+          "source_url": "https://www.adzuna.in/details/5998961300",
+          "retrieved_at": "2026-12-14T18:54:04+00:00"
+        },
+        {
+          "posting_id": "5999003961",
+          "values": {
+            "salary_min": 81000.0,
+            "salary_max": 99000.0,
+            "is_predicted": false
+          },
+          "source_url": "https://www.adzuna.in/details/5999003961",
+          "retrieved_at": "2026-12-14T18:54:04+00:00"
+        }
+      ]
+    },
+    "pay.usable_rate": {
+      "subject": "relevant postings with a usable salary",
+      "kind": "share",
+      "value": 10.4,
+      "unit": "%",
+      "numerator": 8,
+      "denominator": 77,
+      "method": "disclosed, two-sided, in request currency and within plausible annual bounds / relevant",
+      "confidence": "High",
+      "excluded": {
+        "5930114568": "no_salary",
+        "5931482054": "no_salary",
+        "5931827287": "no_salary",
+        "5932384734": "no_salary",
+        "5935580888": "no_salary",
+        "5936315371": "no_salary",
+        "5939439819": "no_salary",
+        "5945911691": "no_salary",
+        "5953983084": "no_salary",
+        "5956638570": "no_salary",
+        "5957706366": "no_salary",
+        "5960011073": "no_salary",
+        "5963463980": "no_salary",
+        "5964769841": "no_salary",
+        "5964774530": "no_salary",
+        "5964782207": "no_salary",
+        "5967963685": "no_salary",
+        "5969568911": "no_salary",
+        "5969967237": "no_salary",
+        "5970531286": "no_salary",
+        "5970540866": "no_salary",
+        "5972370915": "no_salary",
+        "5972408749": "no_salary",
+        "5972595057": "no_salary",
+        "5973090724": "no_salary",
+        "5973111570": "no_salary",
+        "5973688210": "no_salary",
+        "5975254354": "no_salary",
+        "5977501417": "no_salary",
+        "5979231708": "no_salary",
+        "5979238099": "no_salary",
+        "5982300432": "no_salary",
+        "5983333533": "no_salary",
+        "5983734064": "no_salary",
+        "5984617951": "no_salary",
+        "5984919007": "no_salary",
+        "5986177203": "no_salary",
+        "5987239980": "no_salary",
+        "5987462482": "no_salary",
+        "5988869388": "no_salary",
+        "5988869393": "no_salary",
+        "5989225268": "no_salary",
+        "5989783492": "no_salary",
+        "5989799311": "no_salary",
+        "5990723811": "no_salary",
+        "5991319463": "no_salary",
+        "5991326024": "no_salary",
+        "5993356835": "no_salary",
+        "5994272064": "no_salary",
+        "5994548741": "no_salary",
+        "5995666089": "no_salary",
+        "5996252513": "no_salary",
+        "5996255177": "no_salary",
+        "5996767200": "no_salary",
+        "5998138358": "no_salary",
+        "5998156198": "no_salary",
+        "5999003961": "implausible_value_likely_hourly_or_monthly",
+        "6000799289": "no_salary",
+        "6000804540": "no_salary",
+        "6000805227": "no_salary",
+        "6001429083": "no_salary",
+        "6001440839": "no_salary",
+        "6001443804": "no_salary",
+        "6001459846": "no_salary",
+        "6001461608": "no_salary",
+        "6002218535": "no_salary",
+        "6002218969": "no_salary",
+        "6002220974": "no_salary",
+        "6003338825": "no_salary"
+      },
+      "supporting": [
+        {
+          "posting_id": "5955041425",
+          "values": {
+            "salary_min": 800000.0,
+            "salary_max": 1000000.0,
+            "midpoint": 900000.0,
+            "is_predicted": false,
+            "excerpt_period_flag": null
+          },
+          "source_url": "https://www.adzuna.in/details/5955041425",
+          "retrieved_at": "2026-12-14T18:53:57+00:00"
+        },
+        {
+          "posting_id": "5963084588",
+          "values": {
+            "salary_min": 700000.0,
+            "salary_max": 1500000.0,
+            "midpoint": 1100000.0,
+            "is_predicted": false,
+            "excerpt_period_flag": null
+          },
+          "source_url": "https://www.adzuna.in/details/5963084588",
+          "retrieved_at": "2026-12-14T18:53:57+00:00"
+        },
+        {
+          "posting_id": "5964494066",
+          "values": {
+            "salary_min": 700000.0,
+            "salary_max": 1500000.0,
+            "midpoint": 1100000.0,
+            "is_predicted": false,
+            "excerpt_period_flag": null
+          },
+          "source_url": "https://www.adzuna.in/details/5964494066",
+          "retrieved_at": "2026-12-14T18:53:57+00:00"
+        },
+        {
+          "posting_id": "5967974292",
+          "values": {
+            "salary_min": 600000.0,
+            "salary_max": 600000.0,
+            "midpoint": 600000.0,
+            "is_predicted": false,
+            "excerpt_period_flag": null
+          },
+          "source_url": "https://www.adzuna.in/details/5967974292",
+          "retrieved_at": "2026-12-14T18:53:15+00:00"
+        },
+        {
+          "posting_id": "5987233012",
+          "values": {
+            "salary_min": 1200000.0,
+            "salary_max": 2000000.0,
+            "midpoint": 1600000.0,
+            "is_predicted": false,
+            "excerpt_period_flag": null
+          },
+          "source_url": "https://www.adzuna.in/details/5987233012",
+          "retrieved_at": "2026-12-14T18:53:14+00:00"
+        },
+        {
+          "posting_id": "5997996462",
+          "values": {
+            "salary_min": 1100000.0,
+            "salary_max": 1800000.0,
+            "midpoint": 1450000.0,
+            "is_predicted": false,
+            "excerpt_period_flag": null
+          },
+          "source_url": "https://www.adzuna.in/details/5997996462",
+          "retrieved_at": "2026-12-14T18:53:14+00:00"
+        },
+        {
+          "posting_id": "5998961149",
+          "values": {
+            "salary_min": 2000000.0,
+            "salary_max": 4000000.0,
+            "midpoint": 3000000.0,
+            "is_predicted": false,
+            "excerpt_period_flag": null
+          },
+          "source_url": "https://www.adzuna.in/details/5998961149",
+          "retrieved_at": "2026-12-14T18:54:04+00:00"
+        },
+        {
+          "posting_id": "5998961300",
+          "values": {
+            "salary_min": 500000.0,
+            "salary_max": 9500000.0,
+            "midpoint": 5000000.0,
+            "is_predicted": false,
+            "excerpt_period_flag": null
+          },
+          "source_url": "https://www.adzuna.in/details/5998961300",
+          "retrieved_at": "2026-12-14T18:54:04+00:00"
+        }
+      ]
+    },
+    "pay.median": {
+      "subject": "median disclosed salary",
+      "kind": "salary",
+      "value": 1275000.0,
+      "unit": "INR/year",
+      "numerator": null,
+      "denominator": 8,
+      "method": "percentile of usable annual midpoints ((min+max)/2), linear interpolation; no unit conversion",
+      "confidence": "Low",
+      "excluded": {
+        "5930114568": "no_salary",
+        "5931482054": "no_salary",
+        "5931827287": "no_salary",
+        "5932384734": "no_salary",
+        "5935580888": "no_salary",
+        "5936315371": "no_salary",
+        "5939439819": "no_salary",
+        "5945911691": "no_salary",
+        "5953983084": "no_salary",
+        "5956638570": "no_salary",
+        "5957706366": "no_salary",
+        "5960011073": "no_salary",
+        "5963463980": "no_salary",
+        "5964769841": "no_salary",
+        "5964774530": "no_salary",
+        "5964782207": "no_salary",
+        "5967963685": "no_salary",
+        "5969568911": "no_salary",
+        "5969967237": "no_salary",
+        "5970531286": "no_salary",
+        "5970540866": "no_salary",
+        "5972370915": "no_salary",
+        "5972408749": "no_salary",
+        "5972595057": "no_salary",
+        "5973090724": "no_salary",
+        "5973111570": "no_salary",
+        "5973688210": "no_salary",
+        "5975254354": "no_salary",
+        "5977501417": "no_salary",
+        "5979231708": "no_salary",
+        "5979238099": "no_salary",
+        "5982300432": "no_salary",
+        "5983333533": "no_salary",
+        "5983734064": "no_salary",
+        "5984617951": "no_salary",
+        "5984919007": "no_salary",
+        "5986177203": "no_salary",
+        "5987239980": "no_salary",
+        "5987462482": "no_salary",
+        "5988869388": "no_salary",
+        "5988869393": "no_salary",
+        "5989225268": "no_salary",
+        "5989783492": "no_salary",
+        "5989799311": "no_salary",
+        "5990723811": "no_salary",
+        "5991319463": "no_salary",
+        "5991326024": "no_salary",
+        "5993356835": "no_salary",
+        "5994272064": "no_salary",
+        "5994548741": "no_salary",
+        "5995666089": "no_salary",
+        "5996252513": "no_salary",
+        "5996255177": "no_salary",
+        "5996767200": "no_salary",
+        "5998138358": "no_salary",
+        "5998156198": "no_salary",
+        "5999003961": "implausible_value_likely_hourly_or_monthly",
+        "6000799289": "no_salary",
+        "6000804540": "no_salary",
+        "6000805227": "no_salary",
+        "6001429083": "no_salary",
+        "6001440839": "no_salary",
+        "6001443804": "no_salary",
+        "6001459846": "no_salary",
+        "6001461608": "no_salary",
+        "6002218535": "no_salary",
+        "6002218969": "no_salary",
+        "6002220974": "no_salary",
+        "6003338825": "no_salary"
+      },
+      "supporting": [
+        {
+          "posting_id": "5955041425",
+          "values": {
+            "salary_min": 800000.0,
+            "salary_max": 1000000.0,
+            "midpoint": 900000.0,
+            "is_predicted": false,
+            "excerpt_period_flag": null
+          },
+          "source_url": "https://www.adzuna.in/details/5955041425",
+          "retrieved_at": "2026-12-14T18:53:57+00:00"
+        },
+        {
+          "posting_id": "5963084588",
+          "values": {
+            "salary_min": 700000.0,
+            "salary_max": 1500000.0,
+            "midpoint": 1100000.0,
+            "is_predicted": false,
+            "excerpt_period_flag": null
+          },
+          "source_url": "https://www.adzuna.in/details/5963084588",
+          "retrieved_at": "2026-12-14T18:53:57+00:00"
+        },
+        {
+          "posting_id": "5964494066",
+          "values": {
+            "salary_min": 700000.0,
+            "salary_max": 1500000.0,
+            "midpoint": 1100000.0,
+            "is_predicted": false,
+            "excerpt_period_flag": null
+          },
+          "source_url": "https://www.adzuna.in/details/5964494066",
+          "retrieved_at": "2026-12-14T18:53:57+00:00"
+        },
+        {
+          "posting_id": "5967974292",
+          "values": {
+            "salary_min": 600000.0,
+            "salary_max": 600000.0,
+            "midpoint": 600000.0,
+            "is_predicted": false,
+            "excerpt_period_flag": null
+          },
+          "source_url": "https://www.adzuna.in/details/5967974292",
+          "retrieved_at": "2026-12-14T18:53:15+00:00"
+        },
+        {
+          "posting_id": "5987233012",
+          "values": {
+            "salary_min": 1200000.0,
+            "salary_max": 2000000.0,
+            "midpoint": 1600000.0,
+            "is_predicted": false,
+            "excerpt_period_flag": null
+          },
+          "source_url": "https://www.adzuna.in/details/5987233012",
+          "retrieved_at": "2026-12-14T18:53:14+00:00"
+        },
+        {
+          "posting_id": "5997996462",
+          "values": {
+            "salary_min": 1100000.0,
+            "salary_max": 1800000.0,
+            "midpoint": 1450000.0,
+            "is_predicted": false,
+            "excerpt_period_flag": null
+          },
+          "source_url": "https://www.adzuna.in/details/5997996462",
+          "retrieved_at": "2026-12-14T18:53:14+00:00"
+        },
+        {
+          "posting_id": "5998961149",
+          "values": {
+            "salary_min": 2000000.0,
+            "salary_max": 4000000.0,
+            "midpoint": 3000000.0,
+            "is_predicted": false,
+            "excerpt_period_flag": null
+          },
+          "source_url": "https://www.adzuna.in/details/5998961149",
+          "retrieved_at": "2026-12-14T18:54:04+00:00"
+        },
+        {
+          "posting_id": "5998961300",
+          "values": {
+            "salary_min": 500000.0,
+            "salary_max": 9500000.0,
+            "midpoint": 5000000.0,
+            "is_predicted": false,
+            "excerpt_period_flag": null
+          },
+          "source_url": "https://www.adzuna.in/details/5998961300",
+          "retrieved_at": "2026-12-14T18:54:04+00:00"
+        }
+      ]
+    },
+    "pay.p25": {
+      "subject": "25th percentile disclosed salary",
+      "kind": "salary",
+      "value": 1050000.0,
+      "unit": "INR/year",
+      "numerator": null,
+      "denominator": 8,
+      "method": "percentile of usable annual midpoints ((min+max)/2), linear interpolation; no unit conversion",
+      "confidence": "Low",
+      "excluded": {
+        "5930114568": "no_salary",
+        "5931482054": "no_salary",
+        "5931827287": "no_salary",
+        "5932384734": "no_salary",
+        "5935580888": "no_salary",
+        "5936315371": "no_salary",
+        "5939439819": "no_salary",
+        "5945911691": "no_salary",
+        "5953983084": "no_salary",
+        "5956638570": "no_salary",
+        "5957706366": "no_salary",
+        "5960011073": "no_salary",
+        "5963463980": "no_salary",
+        "5964769841": "no_salary",
+        "5964774530": "no_salary",
+        "5964782207": "no_salary",
+        "5967963685": "no_salary",
+        "5969568911": "no_salary",
+        "5969967237": "no_salary",
+        "5970531286": "no_salary",
+        "5970540866": "no_salary",
+        "5972370915": "no_salary",
+        "5972408749": "no_salary",
+        "5972595057": "no_salary",
+        "5973090724": "no_salary",
+        "5973111570": "no_salary",
+        "5973688210": "no_salary",
+        "5975254354": "no_salary",
+        "5977501417": "no_salary",
+        "5979231708": "no_salary",
+        "5979238099": "no_salary",
+        "5982300432": "no_salary",
+        "5983333533": "no_salary",
+        "5983734064": "no_salary",
+        "5984617951": "no_salary",
+        "5984919007": "no_salary",
+        "5986177203": "no_salary",
+        "5987239980": "no_salary",
+        "5987462482": "no_salary",
+        "5988869388": "no_salary",
+        "5988869393": "no_salary",
+        "5989225268": "no_salary",
+        "5989783492": "no_salary",
+        "5989799311": "no_salary",
+        "5990723811": "no_salary",
+        "5991319463": "no_salary",
+        "5991326024": "no_salary",
+        "5993356835": "no_salary",
+        "5994272064": "no_salary",
+        "5994548741": "no_salary",
+        "5995666089": "no_salary",
+        "5996252513": "no_salary",
+        "5996255177": "no_salary",
+        "5996767200": "no_salary",
+        "5998138358": "no_salary",
+        "5998156198": "no_salary",
+        "5999003961": "implausible_value_likely_hourly_or_monthly",
+        "6000799289": "no_salary",
+        "6000804540": "no_salary",
+        "6000805227": "no_salary",
+        "6001429083": "no_salary",
+        "6001440839": "no_salary",
+        "6001443804": "no_salary",
+        "6001459846": "no_salary",
+        "6001461608": "no_salary",
+        "6002218535": "no_salary",
+        "6002218969": "no_salary",
+        "6002220974": "no_salary",
+        "6003338825": "no_salary"
+      },
+      "supporting": [
+        {
+          "posting_id": "5955041425",
+          "values": {
+            "salary_min": 800000.0,
+            "salary_max": 1000000.0,
+            "midpoint": 900000.0,
+            "is_predicted": false,
+            "excerpt_period_flag": null
+          },
+          "source_url": "https://www.adzuna.in/details/5955041425",
+          "retrieved_at": "2026-12-14T18:53:57+00:00"
+        },
+        {
+          "posting_id": "5963084588",
+          "values": {
+            "salary_min": 700000.0,
+            "salary_max": 1500000.0,
+            "midpoint": 1100000.0,
+            "is_predicted": false,
+            "excerpt_period_flag": null
+          },
+          "source_url": "https://www.adzuna.in/details/5963084588",
+          "retrieved_at": "2026-12-14T18:53:57+00:00"
+        },
+        {
+          "posting_id": "5964494066",
+          "values": {
+            "salary_min": 700000.0,
+            "salary_max": 1500000.0,
+            "midpoint": 1100000.0,
+            "is_predicted": false,
+            "excerpt_period_flag": null
+          },
+          "source_url": "https://www.adzuna.in/details/5964494066",
+          "retrieved_at": "2026-12-14T18:53:57+00:00"
+        },
+        {
+          "posting_id": "5967974292",
+          "values": {
+            "salary_min": 600000.0,
+            "salary_max": 600000.0,
+            "midpoint": 600000.0,
+            "is_predicted": false,
+            "excerpt_period_flag": null
+          },
+          "source_url": "https://www.adzuna.in/details/5967974292",
+          "retrieved_at": "2026-12-14T18:53:15+00:00"
+        },
+        {
+          "posting_id": "5987233012",
+          "values": {
+            "salary_min": 1200000.0,
+            "salary_max": 2000000.0,
+            "midpoint": 1600000.0,
+            "is_predicted": false,
+            "excerpt_period_flag": null
+          },
+          "source_url": "https://www.adzuna.in/details/5987233012",
+          "retrieved_at": "2026-12-14T18:53:14+00:00"
+        },
+        {
+          "posting_id": "5997996462",
+          "values": {
+            "salary_min": 1100000.0,
+            "salary_max": 1800000.0,
+            "midpoint": 1450000.0,
+            "is_predicted": false,
+            "excerpt_period_flag": null
+          },
+          "source_url": "https://www.adzuna.in/details/5997996462",
+          "retrieved_at": "2026-12-14T18:53:14+00:00"
+        },
+        {
+          "posting_id": "5998961149",
+          "values": {
+            "salary_min": 2000000.0,
+            "salary_max": 4000000.0,
+            "midpoint": 3000000.0,
+            "is_predicted": false,
+            "excerpt_period_flag": null
+          },
+          "source_url": "https://www.adzuna.in/details/5998961149",
+          "retrieved_at": "2026-12-14T18:54:04+00:00"
+        },
+        {
+          "posting_id": "5998961300",
+          "values": {
+            "salary_min": 500000.0,
+            "salary_max": 9500000.0,
+            "midpoint": 5000000.0,
+            "is_predicted": false,
+            "excerpt_period_flag": null
+          },
+          "source_url": "https://www.adzuna.in/details/5998961300",
+          "retrieved_at": "2026-12-14T18:54:04+00:00"
+        }
+      ]
+    },
+    "pay.p75": {
+      "subject": "75th percentile disclosed salary",
+      "kind": "salary",
+      "value": 1950000.0,
+      "unit": "INR/year",
+      "numerator": null,
+      "denominator": 8,
+      "method": "percentile of usable annual midpoints ((min+max)/2), linear interpolation; no unit conversion",
+      "confidence": "Low",
+      "excluded": {
+        "5930114568": "no_salary",
+        "5931482054": "no_salary",
+        "5931827287": "no_salary",
+        "5932384734": "no_salary",
+        "5935580888": "no_salary",
+        "5936315371": "no_salary",
+        "5939439819": "no_salary",
+        "5945911691": "no_salary",
+        "5953983084": "no_salary",
+        "5956638570": "no_salary",
+        "5957706366": "no_salary",
+        "5960011073": "no_salary",
+        "5963463980": "no_salary",
+        "5964769841": "no_salary",
+        "5964774530": "no_salary",
+        "5964782207": "no_salary",
+        "5967963685": "no_salary",
+        "5969568911": "no_salary",
+        "5969967237": "no_salary",
+        "5970531286": "no_salary",
+        "5970540866": "no_salary",
+        "5972370915": "no_salary",
+        "5972408749": "no_salary",
+        "5972595057": "no_salary",
+        "5973090724": "no_salary",
+        "5973111570": "no_salary",
+        "5973688210": "no_salary",
+        "5975254354": "no_salary",
+        "5977501417": "no_salary",
+        "5979231708": "no_salary",
+        "5979238099": "no_salary",
+        "5982300432": "no_salary",
+        "5983333533": "no_salary",
+        "5983734064": "no_salary",
+        "5984617951": "no_salary",
+        "5984919007": "no_salary",
+        "5986177203": "no_salary",
+        "5987239980": "no_salary",
+        "5987462482": "no_salary",
+        "5988869388": "no_salary",
+        "5988869393": "no_salary",
+        "5989225268": "no_salary",
+        "5989783492": "no_salary",
+        "5989799311": "no_salary",
+        "5990723811": "no_salary",
+        "5991319463": "no_salary",
+        "5991326024": "no_salary",
+        "5993356835": "no_salary",
+        "5994272064": "no_salary",
+        "5994548741": "no_salary",
+        "5995666089": "no_salary",
+        "5996252513": "no_salary",
+        "5996255177": "no_salary",
+        "5996767200": "no_salary",
+        "5998138358": "no_salary",
+        "5998156198": "no_salary",
+        "5999003961": "implausible_value_likely_hourly_or_monthly",
+        "6000799289": "no_salary",
+        "6000804540": "no_salary",
+        "6000805227": "no_salary",
+        "6001429083": "no_salary",
+        "6001440839": "no_salary",
+        "6001443804": "no_salary",
+        "6001459846": "no_salary",
+        "6001461608": "no_salary",
+        "6002218535": "no_salary",
+        "6002218969": "no_salary",
+        "6002220974": "no_salary",
+        "6003338825": "no_salary"
+      },
+      "supporting": [
+        {
+          "posting_id": "5955041425",
+          "values": {
+            "salary_min": 800000.0,
+            "salary_max": 1000000.0,
+            "midpoint": 900000.0,
+            "is_predicted": false,
+            "excerpt_period_flag": null
+          },
+          "source_url": "https://www.adzuna.in/details/5955041425",
+          "retrieved_at": "2026-12-14T18:53:57+00:00"
+        },
+        {
+          "posting_id": "5963084588",
+          "values": {
+            "salary_min": 700000.0,
+            "salary_max": 1500000.0,
+            "midpoint": 1100000.0,
+            "is_predicted": false,
+            "excerpt_period_flag": null
+          },
+          "source_url": "https://www.adzuna.in/details/5963084588",
+          "retrieved_at": "2026-12-14T18:53:57+00:00"
+        },
+        {
+          "posting_id": "5964494066",
+          "values": {
+            "salary_min": 700000.0,
+            "salary_max": 1500000.0,
+            "midpoint": 1100000.0,
+            "is_predicted": false,
+            "excerpt_period_flag": null
+          },
+          "source_url": "https://www.adzuna.in/details/5964494066",
+          "retrieved_at": "2026-12-14T18:53:57+00:00"
+        },
+        {
+          "posting_id": "5967974292",
+          "values": {
+            "salary_min": 600000.0,
+            "salary_max": 600000.0,
+            "midpoint": 600000.0,
+            "is_predicted": false,
+            "excerpt_period_flag": null
+          },
+          "source_url": "https://www.adzuna.in/details/5967974292",
+          "retrieved_at": "2026-12-14T18:53:15+00:00"
+        },
+        {
+          "posting_id": "5987233012",
+          "values": {
+            "salary_min": 1200000.0,
+            "salary_max": 2000000.0,
+            "midpoint": 1600000.0,
+            "is_predicted": false,
+            "excerpt_period_flag": null
+          },
+          "source_url": "https://www.adzuna.in/details/5987233012",
+          "retrieved_at": "2026-12-14T18:53:14+00:00"
+        },
+        {
+          "posting_id": "5997996462",
+          "values": {
+            "salary_min": 1100000.0,
+            "salary_max": 1800000.0,
+            "midpoint": 1450000.0,
+            "is_predicted": false,
+            "excerpt_period_flag": null
+          },
+          "source_url": "https://www.adzuna.in/details/5997996462",
+          "retrieved_at": "2026-12-14T18:53:14+00:00"
+        },
+        {
+          "posting_id": "5998961149",
+          "values": {
+            "salary_min": 2000000.0,
+            "salary_max": 4000000.0,
+            "midpoint": 3000000.0,
+            "is_predicted": false,
+            "excerpt_period_flag": null
+          },
+          "source_url": "https://www.adzuna.in/details/5998961149",
+          "retrieved_at": "2026-12-14T18:54:04+00:00"
+        },
+        {
+          "posting_id": "5998961300",
+          "values": {
+            "salary_min": 500000.0,
+            "salary_max": 9500000.0,
+            "midpoint": 5000000.0,
+            "is_predicted": false,
+            "excerpt_period_flag": null
+          },
+          "source_url": "https://www.adzuna.in/details/5998961300",
+          "retrieved_at": "2026-12-14T18:54:04+00:00"
+        }
+      ]
+    },
+    "pay.spread_ratio": {
+      "subject": "pay spread",
+      "kind": "estimate",
+      "value": 0.706,
+      "unit": "ratio",
+      "numerator": null,
+      "denominator": 8,
+      "method": "(p75 - p25) / median; context only, not a pay premium",
+      "confidence": "Low",
+      "excluded": {},
+      "supporting": []
+    },
+    "skills.analysed_count": {
+      "subject": "posting excerpts analysed for skills",
+      "kind": "count",
+      "value": 77.0,
+      "unit": "postings",
+      "numerator": null,
+      "denominator": null,
+      "method": "count",
+      "confidence": "High",
+      "excluded": {},
+      "supporting": [
+        {
+          "posting_id": "5930114568",
+          "values": {},
+          "source_url": "https://www.adzuna.in/details/5930114568",
+          "retrieved_at": "2026-12-14T18:53:57+00:00"
+        },
+        {
+          "posting_id": "5931482054",
+          "values": {},
+          "source_url": "https://www.adzuna.in/details/5931482054",
+          "retrieved_at": "2026-12-14T18:53:57+00:00"
+        },
+        {
+          "posting_id": "5931827287",
+          "values": {},
+          "source_url": "https://www.adzuna.in/details/5931827287",
+          "retrieved_at": "2026-12-14T18:53:57+00:00"
+        },
+        {
+          "posting_id": "5932384734",
+          "values": {},
+          "source_url": "https://www.adzuna.in/details/5932384734",
+          "retrieved_at": "2026-12-14T18:53:57+00:00"
+        },
+        {
+          "posting_id": "5935580888",
+          "values": {},
+          "source_url": "https://www.adzuna.in/details/5935580888",
+          "retrieved_at": "2026-12-14T18:53:57+00:00"
+        },
+        {
+          "posting_id": "5936315371",
+          "values": {},
+          "source_url": "https://www.adzuna.in/details/5936315371",
+          "retrieved_at": "2026-12-14T18:53:57+00:00"
+        },
+        {
+          "posting_id": "5939439819",
+          "values": {},
+          "source_url": "https://www.adzuna.in/details/5939439819",
+          "retrieved_at": "2026-12-14T18:53:57+00:00"
+        },
+        {
+          "posting_id": "5945911691",
+          "values": {},
+          "source_url": "https://www.adzuna.in/details/5945911691",
+          "retrieved_at": "2026-12-14T18:53:57+00:00"
+        },
+        {
+          "posting_id": "5953983084",
+          "values": {},
+          "source_url": "https://www.adzuna.in/details/5953983084",
+          "retrieved_at": "2026-12-14T18:53:57+00:00"
+        },
+        {
+          "posting_id": "5955041425",
+          "values": {},
+          "source_url": "https://www.adzuna.in/details/5955041425",
+          "retrieved_at": "2026-12-14T18:53:57+00:00"
+        },
+        {
+          "posting_id": "5956638570",
+          "values": {},
+          "source_url": "https://www.adzuna.in/details/5956638570",
+          "retrieved_at": "2026-12-14T18:53:57+00:00"
+        },
+        {
+          "posting_id": "5957706366",
+          "values": {},
+          "source_url": "https://www.adzuna.in/details/5957706366",
+          "retrieved_at": "2026-12-14T18:53:57+00:00"
+        },
+        {
+          "posting_id": "5960011073",
+          "values": {},
+          "source_url": "https://www.adzuna.in/details/5960011073",
+          "retrieved_at": "2026-12-14T18:53:57+00:00"
+        },
+        {
+          "posting_id": "5963084588",
+          "values": {},
+          "source_url": "https://www.adzuna.in/details/5963084588",
+          "retrieved_at": "2026-12-14T18:53:57+00:00"
+        },
+        {
+          "posting_id": "5963463980",
+          "values": {},
+          "source_url": "https://www.adzuna.in/details/5963463980",
+          "retrieved_at": "2026-12-14T18:53:57+00:00"
+        },
+        {
+          "posting_id": "5964494066",
+          "values": {},
+          "source_url": "https://www.adzuna.in/details/5964494066",
+          "retrieved_at": "2026-12-14T18:53:57+00:00"
+        },
+        {
+          "posting_id": "5964769841",
+          "values": {},
+          "source_url": "https://www.adzuna.in/details/5964769841",
+          "retrieved_at": "2026-12-14T18:53:57+00:00"
+        },
+        {
+          "posting_id": "5964774530",
+          "values": {},
+          "source_url": "https://www.adzuna.in/details/5964774530",
+          "retrieved_at": "2026-12-14T18:53:57+00:00"
+        },
+        {
+          "posting_id": "5964782207",
+          "values": {},
+          "source_url": "https://www.adzuna.in/details/5964782207",
+          "retrieved_at": "2026-12-14T18:53:57+00:00"
+        },
+        {
+          "posting_id": "5967963685",
+          "values": {},
+          "source_url": "https://www.adzuna.in/details/5967963685",
+          "retrieved_at": "2026-12-14T18:53:39+00:00"
+        },
+        {
+          "posting_id": "5967974292",
+          "values": {},
+          "source_url": "https://www.adzuna.in/details/5967974292",
+          "retrieved_at": "2026-12-14T18:53:15+00:00"
+        },
+        {
+          "posting_id": "5969568911",
+          "values": {},
+          "source_url": "https://www.adzuna.in/details/5969568911",
+          "retrieved_at": "2026-12-14T18:53:15+00:00"
+        },
+        {
+          "posting_id": "5969967237",
+          "values": {},
+          "source_url": "https://www.adzuna.in/details/5969967237",
+          "retrieved_at": "2026-12-14T18:53:39+00:00"
+        },
+        {
+          "posting_id": "5970531286",
+          "values": {},
+          "source_url": "https://www.adzuna.in/details/5970531286",
+          "retrieved_at": "2026-12-14T18:53:15+00:00"
+        },
+        {
+          "posting_id": "5970540866",
+          "values": {},
+          "source_url": "https://www.adzuna.in/details/5970540866",
+          "retrieved_at": "2026-12-14T18:53:39+00:00"
+        },
+        {
+          "posting_id": "5972370915",
+          "values": {},
+          "source_url": "https://www.adzuna.in/details/5972370915",
+          "retrieved_at": "2026-12-14T18:53:15+00:00"
+        },
+        {
+          "posting_id": "5972408749",
+          "values": {},
+          "source_url": "https://www.adzuna.in/details/5972408749",
+          "retrieved_at": "2026-12-14T18:53:15+00:00"
+        },
+        {
+          "posting_id": "5972595057",
+          "values": {},
+          "source_url": "https://www.adzuna.in/details/5972595057",
+          "retrieved_at": "2026-12-14T18:53:15+00:00"
+        },
+        {
+          "posting_id": "5973090724",
+          "values": {},
+          "source_url": "https://www.adzuna.in/details/5973090724",
+          "retrieved_at": "2026-12-14T18:53:39+00:00"
+        },
+        {
+          "posting_id": "5973111570",
+          "values": {},
+          "source_url": "https://www.adzuna.in/details/5973111570",
+          "retrieved_at": "2026-12-14T18:53:15+00:00"
+        },
+        {
+          "posting_id": "5973688210",
+          "values": {},
+          "source_url": "https://www.adzuna.in/details/5973688210",
+          "retrieved_at": "2026-12-14T18:53:39+00:00"
+        },
+        {
+          "posting_id": "5975254354",
+          "values": {},
+          "source_url": "https://www.adzuna.in/details/5975254354",
+          "retrieved_at": "2026-12-14T18:53:14+00:00"
+        },
+        {
+          "posting_id": "5977501417",
+          "values": {},
+          "source_url": "https://www.adzuna.in/details/5977501417",
+          "retrieved_at": "2026-12-14T18:53:39+00:00"
+        },
+        {
+          "posting_id": "5979231708",
+          "values": {},
+          "source_url": "https://www.adzuna.in/details/5979231708",
+          "retrieved_at": "2026-12-14T18:53:39+00:00"
+        },
+        {
+          "posting_id": "5979238099",
+          "values": {},
+          "source_url": "https://www.adzuna.in/details/5979238099",
+          "retrieved_at": "2026-12-14T18:53:14+00:00"
+        },
+        {
+          "posting_id": "5982300432",
+          "values": {},
+          "source_url": "https://www.adzuna.in/details/5982300432",
+          "retrieved_at": "2026-12-14T18:53:14+00:00"
+        },
+        {
+          "posting_id": "5983333533",
+          "values": {},
+          "source_url": "https://www.adzuna.in/details/5983333533",
+          "retrieved_at": "2026-12-14T18:53:14+00:00"
+        },
+        {
+          "posting_id": "5983734064",
+          "values": {},
+          "source_url": "https://www.adzuna.in/details/5983734064",
+          "retrieved_at": "2026-12-14T18:53:14+00:00"
+        },
+        {
+          "posting_id": "5984617951",
+          "values": {},
+          "source_url": "https://www.adzuna.in/details/5984617951",
+          "retrieved_at": "2026-12-14T18:53:39+00:00"
+        },
+        {
+          "posting_id": "5984919007",
+          "values": {},
+          "source_url": "https://www.adzuna.in/details/5984919007",
+          "retrieved_at": "2026-12-14T18:53:14+00:00"
+        },
+        {
+          "posting_id": "5986177203",
+          "values": {},
+          "source_url": "https://www.adzuna.in/details/5986177203",
+          "retrieved_at": "2026-12-14T18:53:14+00:00"
+        },
+        {
+          "posting_id": "5987233012",
+          "values": {},
+          "source_url": "https://www.adzuna.in/details/5987233012",
+          "retrieved_at": "2026-12-14T18:53:14+00:00"
+        },
+        {
+          "posting_id": "5987239980",
+          "values": {},
+          "source_url": "https://www.adzuna.in/details/5987239980",
+          "retrieved_at": "2026-12-14T18:53:14+00:00"
+        },
+        {
+          "posting_id": "5987462482",
+          "values": {},
+          "source_url": "https://www.adzuna.in/details/5987462482",
+          "retrieved_at": "2026-12-14T18:53:14+00:00"
+        },
+        {
+          "posting_id": "5988869388",
+          "values": {},
+          "source_url": "https://www.adzuna.in/details/5988869388",
+          "retrieved_at": "2026-12-14T18:53:14+00:00"
+        },
+        {
+          "posting_id": "5988869393",
+          "values": {},
+          "source_url": "https://www.adzuna.in/details/5988869393",
+          "retrieved_at": "2026-12-14T18:53:14+00:00"
+        },
+        {
+          "posting_id": "5989225268",
+          "values": {},
+          "source_url": "https://www.adzuna.in/details/5989225268",
+          "retrieved_at": "2026-12-14T18:53:39+00:00"
+        },
+        {
+          "posting_id": "5989783492",
+          "values": {},
+          "source_url": "https://www.adzuna.in/details/5989783492",
+          "retrieved_at": "2026-12-14T18:53:14+00:00"
+        },
+        {
+          "posting_id": "5989799311",
+          "values": {},
+          "source_url": "https://www.adzuna.in/details/5989799311",
+          "retrieved_at": "2026-12-14T18:53:39+00:00"
+        },
+        {
+          "posting_id": "5990723811",
+          "values": {},
+          "source_url": "https://www.adzuna.in/details/5990723811",
+          "retrieved_at": "2026-12-14T18:53:14+00:00"
+        },
+        {
+          "posting_id": "5991319463",
+          "values": {},
+          "source_url": "https://www.adzuna.in/details/5991319463",
+          "retrieved_at": "2026-12-14T18:53:14+00:00"
+        },
+        {
+          "posting_id": "5991326024",
+          "values": {},
+          "source_url": "https://www.adzuna.in/details/5991326024",
+          "retrieved_at": "2026-12-14T18:53:39+00:00"
+        },
+        {
+          "posting_id": "5993356835",
+          "values": {},
+          "source_url": "https://www.adzuna.in/details/5993356835",
+          "retrieved_at": "2026-12-14T18:53:14+00:00"
+        },
+        {
+          "posting_id": "5994272064",
+          "values": {},
+          "source_url": "https://www.adzuna.in/details/5994272064",
+          "retrieved_at": "2026-12-14T18:53:14+00:00"
+        },
+        {
+          "posting_id": "5994548741",
+          "values": {},
+          "source_url": "https://www.adzuna.in/details/5994548741",
+          "retrieved_at": "2026-12-14T18:53:14+00:00"
+        },
+        {
+          "posting_id": "5995666089",
+          "values": {},
+          "source_url": "https://www.adzuna.in/details/5995666089",
+          "retrieved_at": "2026-12-14T18:53:14+00:00"
+        },
+        {
+          "posting_id": "5996252513",
+          "values": {},
+          "source_url": "https://www.adzuna.in/details/5996252513",
+          "retrieved_at": "2026-12-14T18:53:14+00:00"
+        },
+        {
+          "posting_id": "5996255177",
+          "values": {},
+          "source_url": "https://www.adzuna.in/details/5996255177",
+          "retrieved_at": "2026-12-14T18:53:14+00:00"
+        },
+        {
+          "posting_id": "5996767200",
+          "values": {},
+          "source_url": "https://www.adzuna.in/details/5996767200",
+          "retrieved_at": "2026-12-14T18:53:14+00:00"
+        },
+        {
+          "posting_id": "5997996462",
+          "values": {},
+          "source_url": "https://www.adzuna.in/details/5997996462",
+          "retrieved_at": "2026-12-14T18:53:14+00:00"
+        },
+        {
+          "posting_id": "5998138358",
+          "values": {},
+          "source_url": "https://www.adzuna.in/details/5998138358",
+          "retrieved_at": "2026-12-14T18:54:04+00:00"
+        },
+        {
+          "posting_id": "5998156198",
+          "values": {},
+          "source_url": "https://www.adzuna.in/details/5998156198",
+          "retrieved_at": "2026-12-14T18:54:04+00:00"
+        },
+        {
+          "posting_id": "5998961149",
+          "values": {},
+          "source_url": "https://www.adzuna.in/details/5998961149",
+          "retrieved_at": "2026-12-14T18:54:04+00:00"
+        },
+        {
+          "posting_id": "5998961300",
+          "values": {},
+          "source_url": "https://www.adzuna.in/details/5998961300",
+          "retrieved_at": "2026-12-14T18:54:04+00:00"
+        },
+        {
+          "posting_id": "5999003961",
+          "values": {},
+          "source_url": "https://www.adzuna.in/details/5999003961",
+          "retrieved_at": "2026-12-14T18:54:04+00:00"
+        },
+        {
+          "posting_id": "6000799289",
+          "values": {},
+          "source_url": "https://www.adzuna.in/details/6000799289",
+          "retrieved_at": "2026-12-14T18:54:00+00:00"
+        },
+        {
+          "posting_id": "6000804540",
+          "values": {},
+          "source_url": "https://www.adzuna.in/details/6000804540",
+          "retrieved_at": "2026-12-14T18:53:14+00:00"
+        },
+        {
+          "posting_id": "6000805227",
+          "values": {},
+          "source_url": "https://www.adzuna.in/details/6000805227",
+          "retrieved_at": "2026-12-14T18:53:14+00:00"
+        },
+        {
+          "posting_id": "6001429083",
+          "values": {},
+          "source_url": "https://www.adzuna.in/details/6001429083",
+          "retrieved_at": "2026-12-14T18:53:14+00:00"
+        },
+        {
+          "posting_id": "6001440839",
+          "values": {},
+          "source_url": "https://www.adzuna.in/details/6001440839",
+          "retrieved_at": "2026-12-14T18:53:39+00:00"
+        },
+        {
+          "posting_id": "6001443804",
+          "values": {},
+          "source_url": "https://www.adzuna.in/details/6001443804",
+          "retrieved_at": "2026-12-14T18:54:00+00:00"
+        },
+        {
+          "posting_id": "6001459846",
+          "values": {},
+          "source_url": "https://www.adzuna.in/details/6001459846",
+          "retrieved_at": "2026-12-14T18:54:00+00:00"
+        },
+        {
+          "posting_id": "6001461608",
+          "values": {},
+          "source_url": "https://www.adzuna.in/details/6001461608",
+          "retrieved_at": "2026-12-14T18:53:14+00:00"
+        },
+        {
+          "posting_id": "6002218535",
+          "values": {},
+          "source_url": "https://www.adzuna.in/details/6002218535",
+          "retrieved_at": "2026-12-14T18:54:00+00:00"
+        },
+        {
+          "posting_id": "6002218969",
+          "values": {},
+          "source_url": "https://www.adzuna.in/details/6002218969",
+          "retrieved_at": "2026-12-14T18:53:14+00:00"
+        },
+        {
+          "posting_id": "6002220974",
+          "values": {},
+          "source_url": "https://www.adzuna.in/details/6002220974",
+          "retrieved_at": "2026-12-14T18:53:14+00:00"
+        },
+        {
+          "posting_id": "6003338825",
+          "values": {},
+          "source_url": "https://www.adzuna.in/details/6003338825",
+          "retrieved_at": "2026-12-14T18:53:58+00:00"
+        }
+      ]
+    },
+    "skills.no_excerpt_count": {
+      "subject": "relevant postings with no excerpt",
+      "kind": "count",
+      "value": 0.0,
+      "unit": "postings",
+      "numerator": null,
+      "denominator": null,
+      "method": "count",
+      "confidence": "Low",
+      "excluded": {},
+      "supporting": []
+    },
+    "skills.failed_count": {
+      "subject": "relevant postings whose extraction failed",
+      "kind": "count",
+      "value": 0.0,
+      "unit": "postings",
+      "numerator": null,
+      "denominator": null,
+      "method": "count",
+      "confidence": "Low",
+      "excluded": {},
+      "supporting": []
+    },
+    "skill.sql.share": {
+      "subject": "SQL",
+      "kind": "share",
+      "value": 10.4,
+      "unit": "%",
+      "numerator": 8,
+      "denominator": 77,
+      "method": "postings whose excerpt mentions the skill (span-verified, counted once per posting) / analysed posting excerpts; excerpts only, so a lower bound",
+      "confidence": "Medium",
+      "excluded": {},
+      "supporting": [
+        {
+          "posting_id": "5931482054",
+          "values": {
+            "skill": "SQL",
+            "skill_span": "SQL-based data analysis"
+          },
+          "source_url": "https://www.adzuna.in/details/5931482054",
+          "retrieved_at": "2026-12-14T18:53:57+00:00"
+        },
+        {
+          "posting_id": "5955041425",
+          "values": {
+            "skill": "SQL",
+            "skill_span": "SQL and Data Infrastructure"
+          },
+          "source_url": "https://www.adzuna.in/details/5955041425",
+          "retrieved_at": "2026-12-14T18:53:57+00:00"
+        },
+        {
+          "posting_id": "5957706366",
+          "values": {
+            "skill": "SQL",
+            "skill_span": "hands-on SQL"
+          },
+          "source_url": "https://www.adzuna.in/details/5957706366",
+          "retrieved_at": "2026-12-14T18:53:57+00:00"
+        },
+        {
+          "posting_id": "5969967237",
+          "values": {
+            "skill": "SQL",
+            "skill_span": "Sql from 8 years"
+          },
+          "source_url": "https://www.adzuna.in/details/5969967237",
+          "retrieved_at": "2026-12-14T18:53:39+00:00"
+        },
+        {
+          "posting_id": "5983734064",
+          "values": {
+            "skill": "SQL",
+            "skill_span": "SQL & Data Handling"
+          },
+          "source_url": "https://www.adzuna.in/details/5983734064",
+          "retrieved_at": "2026-12-14T18:53:14+00:00"
+        },
+        {
+          "posting_id": "5996767200",
+          "values": {
+            "skill": "SQL",
+            "skill_span": "SQL"
+          },
+          "source_url": "https://www.adzuna.in/details/5996767200",
+          "retrieved_at": "2026-12-14T18:53:14+00:00"
+        },
+        {
+          "posting_id": "6000805227",
+          "values": {
+            "skill": "SQL",
+            "skill_span": "SQL"
+          },
+          "source_url": "https://www.adzuna.in/details/6000805227",
+          "retrieved_at": "2026-12-14T18:53:14+00:00"
+        },
+        {
+          "posting_id": "6001459846",
+          "values": {
+            "skill": "SQL",
+            "skill_span": "SQL queries"
+          },
+          "source_url": "https://www.adzuna.in/details/6001459846",
+          "retrieved_at": "2026-12-14T18:54:00+00:00"
+        }
+      ]
+    },
+    "skill.business_intelligence.share": {
+      "subject": "Business Intelligence",
+      "kind": "share",
+      "value": 5.2,
+      "unit": "%",
+      "numerator": 4,
+      "denominator": 77,
+      "method": "postings whose excerpt mentions the skill (span-verified, counted once per posting) / analysed posting excerpts; excerpts only, so a lower bound",
+      "confidence": "Medium",
+      "excluded": {},
+      "supporting": [
+        {
+          "posting_id": "5982300432",
+          "values": {
+            "skill": "Business Intelligence",
+            "skill_span": "Business Intelligence"
+          },
+          "source_url": "https://www.adzuna.in/details/5982300432",
+          "retrieved_at": "2026-12-14T18:53:14+00:00"
+        },
+        {
+          "posting_id": "5988869388",
+          "values": {
+            "skill": "Business Intelligence",
+            "skill_span": "Business Intelligence"
+          },
+          "source_url": "https://www.adzuna.in/details/5988869388",
+          "retrieved_at": "2026-12-14T18:53:14+00:00"
+        },
+        {
+          "posting_id": "5988869393",
+          "values": {
+            "skill": "Business Intelligence",
+            "skill_span": "Business Intelligence"
+          },
+          "source_url": "https://www.adzuna.in/details/5988869393",
+          "retrieved_at": "2026-12-14T18:53:14+00:00"
+        },
+        {
+          "posting_id": "6002220974",
+          "values": {
+            "skill": "Business Intelligence",
+            "skill_span": "business intelligence"
+          },
+          "source_url": "https://www.adzuna.in/details/6002220974",
+          "retrieved_at": "2026-12-14T18:53:14+00:00"
+        }
+      ]
+    },
+    "skill.power_bi.share": {
+      "subject": "Power BI",
+      "kind": "share",
+      "value": 5.2,
+      "unit": "%",
+      "numerator": 4,
+      "denominator": 77,
+      "method": "postings whose excerpt mentions the skill (span-verified, counted once per posting) / analysed posting excerpts; excerpts only, so a lower bound",
+      "confidence": "Medium",
+      "excluded": {},
+      "supporting": [
+        {
+          "posting_id": "5983734064",
+          "values": {
+            "skill": "Power BI",
+            "skill_span": "Power BI Development"
+          },
+          "source_url": "https://www.adzuna.in/details/5983734064",
+          "retrieved_at": "2026-12-14T18:53:14+00:00"
+        },
+        {
+          "posting_id": "5996767200",
+          "values": {
+            "skill": "Power BI",
+            "skill_span": "Power BI"
+          },
+          "source_url": "https://www.adzuna.in/details/5996767200",
+          "retrieved_at": "2026-12-14T18:53:14+00:00"
+        },
+        {
+          "posting_id": "5998138358",
+          "values": {
+            "skill": "Power BI",
+            "skill_span": "Power BI"
+          },
+          "source_url": "https://www.adzuna.in/details/5998138358",
+          "retrieved_at": "2026-12-14T18:54:04+00:00"
+        },
+        {
+          "posting_id": "6001459846",
+          "values": {
+            "skill": "Power BI",
+            "skill_span": "Power BI"
+          },
+          "source_url": "https://www.adzuna.in/details/6001459846",
+          "retrieved_at": "2026-12-14T18:54:00+00:00"
+        }
+      ]
+    },
+    "skill.data_analytics.share": {
+      "subject": "Data Analytics",
+      "kind": "share",
+      "value": 3.9,
+      "unit": "%",
+      "numerator": 3,
+      "denominator": 77,
+      "method": "postings whose excerpt mentions the skill (span-verified, counted once per posting) / analysed posting excerpts; excerpts only, so a lower bound",
+      "confidence": "Medium",
+      "excluded": {},
+      "supporting": [
+        {
+          "posting_id": "5988869388",
+          "values": {
+            "skill": "Data Analytics",
+            "skill_span": "Data Analytics"
+          },
+          "source_url": "https://www.adzuna.in/details/5988869388",
+          "retrieved_at": "2026-12-14T18:53:14+00:00"
+        },
+        {
+          "posting_id": "5988869393",
+          "values": {
+            "skill": "Data Analytics",
+            "skill_span": "Data Analytics"
+          },
+          "source_url": "https://www.adzuna.in/details/5988869393",
+          "retrieved_at": "2026-12-14T18:53:14+00:00"
+        },
+        {
+          "posting_id": "5998961149",
+          "values": {
+            "skill": "Data Analytics",
+            "skill_span": "Data Analytics"
+          },
+          "source_url": "https://www.adzuna.in/details/5998961149",
+          "retrieved_at": "2026-12-14T18:54:04+00:00"
+        }
+      ]
+    },
+    "skill.data_modeling.share": {
+      "subject": "Data Modeling",
+      "kind": "share",
+      "value": 3.9,
+      "unit": "%",
+      "numerator": 3,
+      "denominator": 77,
+      "method": "postings whose excerpt mentions the skill (span-verified, counted once per posting) / analysed posting excerpts; excerpts only, so a lower bound",
+      "confidence": "Medium",
+      "excluded": {},
+      "supporting": [
+        {
+          "posting_id": "6000799289",
+          "values": {
+            "skill": "Data Modeling",
+            "skill_span": "data modeling"
+          },
+          "source_url": "https://www.adzuna.in/details/6000799289",
+          "retrieved_at": "2026-12-14T18:54:00+00:00"
+        },
+        {
+          "posting_id": "6000805227",
+          "values": {
+            "skill": "Data Modeling",
+            "skill_span": "data modeling"
+          },
+          "source_url": "https://www.adzuna.in/details/6000805227",
+          "retrieved_at": "2026-12-14T18:53:14+00:00"
+        },
+        {
+          "posting_id": "6001459846",
+          "values": {
+            "skill": "Data Modeling",
+            "skill_span": "data modeling"
+          },
+          "source_url": "https://www.adzuna.in/details/6001459846",
+          "retrieved_at": "2026-12-14T18:54:00+00:00"
+        }
+      ]
+    },
+    "skill.business_intelligence_bi.share": {
+      "subject": "Business Intelligence (Bi",
+      "kind": "share",
+      "value": 2.6,
+      "unit": "%",
+      "numerator": 2,
+      "denominator": 77,
+      "method": "postings whose excerpt mentions the skill (span-verified, counted once per posting) / analysed posting excerpts; excerpts only, so a lower bound",
+      "confidence": "Medium",
+      "excluded": {},
+      "supporting": [
+        {
+          "posting_id": "5998961149",
+          "values": {
+            "skill": "Business Intelligence (Bi",
+            "skill_span": "Business Intelligence (BI)"
+          },
+          "source_url": "https://www.adzuna.in/details/5998961149",
+          "retrieved_at": "2026-12-14T18:54:04+00:00"
+        },
+        {
+          "posting_id": "5998961300",
+          "values": {
+            "skill": "Business Intelligence (Bi",
+            "skill_span": "Business Intelligence (BI)"
+          },
+          "source_url": "https://www.adzuna.in/details/5998961300",
+          "retrieved_at": "2026-12-14T18:54:04+00:00"
+        }
+      ]
+    },
+    "skill.intelligent_automation.share": {
+      "subject": "Intelligent Automation",
+      "kind": "share",
+      "value": 2.6,
+      "unit": "%",
+      "numerator": 2,
+      "denominator": 77,
+      "method": "postings whose excerpt mentions the skill (span-verified, counted once per posting) / analysed posting excerpts; excerpts only, so a lower bound",
+      "confidence": "Medium",
+      "excluded": {},
+      "supporting": [
+        {
+          "posting_id": "5988869388",
+          "values": {
+            "skill": "Intelligent Automation",
+            "skill_span": "Intelligent Automation"
+          },
+          "source_url": "https://www.adzuna.in/details/5988869388",
+          "retrieved_at": "2026-12-14T18:53:14+00:00"
+        },
+        {
+          "posting_id": "5988869393",
+          "values": {
+            "skill": "Intelligent Automation",
+            "skill_span": "Intelligent Automation"
+          },
+          "source_url": "https://www.adzuna.in/details/5988869393",
+          "retrieved_at": "2026-12-14T18:53:14+00:00"
+        }
+      ]
+    },
+    "skill.python.share": {
+      "subject": "Python",
+      "kind": "share",
+      "value": 2.6,
+      "unit": "%",
+      "numerator": 2,
+      "denominator": 77,
+      "method": "postings whose excerpt mentions the skill (span-verified, counted once per posting) / analysed posting excerpts; excerpts only, so a lower bound",
+      "confidence": "Medium",
+      "excluded": {},
+      "supporting": [
+        {
+          "posting_id": "5969967237",
+          "values": {
+            "skill": "Python",
+            "skill_span": "Python, Sql from 8 years"
+          },
+          "source_url": "https://www.adzuna.in/details/5969967237",
+          "retrieved_at": "2026-12-14T18:53:39+00:00"
+        },
+        {
+          "posting_id": "6000805227",
+          "values": {
+            "skill": "Python",
+            "skill_span": "Python"
+          },
+          "source_url": "https://www.adzuna.in/details/6000805227",
+          "retrieved_at": "2026-12-14T18:53:14+00:00"
+        }
+      ]
+    },
+    "skill.tableau.share": {
+      "subject": "Tableau",
+      "kind": "share",
+      "value": 2.6,
+      "unit": "%",
+      "numerator": 2,
+      "denominator": 77,
+      "method": "postings whose excerpt mentions the skill (span-verified, counted once per posting) / analysed posting excerpts; excerpts only, so a lower bound",
+      "confidence": "Medium",
+      "excluded": {},
+      "supporting": [
+        {
+          "posting_id": "5931827287",
+          "values": {
+            "skill": "Tableau",
+            "skill_span": "Tableau dashboards"
+          },
+          "source_url": "https://www.adzuna.in/details/5931827287",
+          "retrieved_at": "2026-12-14T18:53:57+00:00"
+        },
+        {
+          "posting_id": "6001459846",
+          "values": {
+            "skill": "Tableau",
+            "skill_span": "Tableau"
+          },
+          "source_url": "https://www.adzuna.in/details/6001459846",
+          "retrieved_at": "2026-12-14T18:54:00+00:00"
+        }
+      ]
+    },
+    "skill.azure.share": {
+      "subject": "Azure",
+      "kind": "share",
+      "value": 1.3,
+      "unit": "%",
+      "numerator": 1,
+      "denominator": 77,
+      "method": "postings whose excerpt mentions the skill (span-verified, counted once per posting) / analysed posting excerpts; excerpts only, so a lower bound",
+      "confidence": "Medium",
+      "excluded": {},
+      "supporting": [
+        {
+          "posting_id": "5967974292",
+          "values": {
+            "skill": "Azure",
+            "skill_span": "experience in Azure cloud technologies"
+          },
+          "source_url": "https://www.adzuna.in/details/5967974292",
+          "retrieved_at": "2026-12-14T18:53:15+00:00"
+        }
+      ]
+    },
+    "skill.bi_reporting_tools.share": {
+      "subject": "Bi/Reporting Tools",
+      "kind": "share",
+      "value": 1.3,
+      "unit": "%",
+      "numerator": 1,
+      "denominator": 77,
+      "method": "postings whose excerpt mentions the skill (span-verified, counted once per posting) / analysed posting excerpts; excerpts only, so a lower bound",
+      "confidence": "Medium",
+      "excluded": {},
+      "supporting": [
+        {
+          "posting_id": "5984919007",
+          "values": {
+            "skill": "Bi/Reporting Tools",
+            "skill_span": "technically skilled in BI/reporting tools"
+          },
+          "source_url": "https://www.adzuna.in/details/5984919007",
+          "retrieved_at": "2026-12-14T18:53:14+00:00"
+        }
+      ]
+    },
+    "skill.dashboards.share": {
+      "subject": "Dashboards",
+      "kind": "share",
+      "value": 1.3,
+      "unit": "%",
+      "numerator": 1,
+      "denominator": 77,
+      "method": "postings whose excerpt mentions the skill (span-verified, counted once per posting) / analysed posting excerpts; excerpts only, so a lower bound",
+      "confidence": "Medium",
+      "excluded": {},
+      "supporting": [
+        {
+          "posting_id": "5983333533",
+          "values": {
+            "skill": "Dashboards",
+            "skill_span": "reports, dashboards, interactive visualizations"
+          },
+          "source_url": "https://www.adzuna.in/details/5983333533",
+          "retrieved_at": "2026-12-14T18:53:14+00:00"
+        }
+      ]
+    },
+    "skill.data_analysis.share": {
+      "subject": "Data Analysis",
+      "kind": "share",
+      "value": 1.3,
+      "unit": "%",
+      "numerator": 1,
+      "denominator": 77,
+      "method": "postings whose excerpt mentions the skill (span-verified, counted once per posting) / analysed posting excerpts; excerpts only, so a lower bound",
+      "confidence": "Medium",
+      "excluded": {},
+      "supporting": [
+        {
+          "posting_id": "5998138358",
+          "values": {
+            "skill": "Data Analysis",
+            "skill_span": "data analysis"
+          },
+          "source_url": "https://www.adzuna.in/details/5998138358",
+          "retrieved_at": "2026-12-14T18:54:04+00:00"
+        }
+      ]
+    },
+    "skill.data_engineering.share": {
+      "subject": "Data Engineering",
+      "kind": "share",
+      "value": 1.3,
+      "unit": "%",
+      "numerator": 1,
+      "denominator": 77,
+      "method": "postings whose excerpt mentions the skill (span-verified, counted once per posting) / analysed posting excerpts; excerpts only, so a lower bound",
+      "confidence": "Medium",
+      "excluded": {},
+      "supporting": [
+        {
+          "posting_id": "5996767200",
+          "values": {
+            "skill": "Data Engineering",
+            "skill_span": "data engineering"
+          },
+          "source_url": "https://www.adzuna.in/details/5996767200",
+          "retrieved_at": "2026-12-14T18:53:14+00:00"
+        }
+      ]
+    },
+    "skill.data_modelling.share": {
+      "subject": "Data Modelling",
+      "kind": "share",
+      "value": 1.3,
+      "unit": "%",
+      "numerator": 1,
+      "denominator": 77,
+      "method": "postings whose excerpt mentions the skill (span-verified, counted once per posting) / analysed posting excerpts; excerpts only, so a lower bound",
+      "confidence": "Medium",
+      "excluded": {},
+      "supporting": [
+        {
+          "posting_id": "5996767200",
+          "values": {
+            "skill": "Data Modelling",
+            "skill_span": "data modelling"
+          },
+          "source_url": "https://www.adzuna.in/details/5996767200",
+          "retrieved_at": "2026-12-14T18:53:14+00:00"
+        }
+      ]
+    },
+    "skill.data_pipelines.share": {
+      "subject": "Data Pipelines",
+      "kind": "share",
+      "value": 1.3,
+      "unit": "%",
+      "numerator": 1,
+      "denominator": 77,
+      "method": "postings whose excerpt mentions the skill (span-verified, counted once per posting) / analysed posting excerpts; excerpts only, so a lower bound",
+      "confidence": "Medium",
+      "excluded": {},
+      "supporting": [
+        {
+          "posting_id": "5997996462",
+          "values": {
+            "skill": "Data Pipelines",
+            "skill_span": "data pipelines"
+          },
+          "source_url": "https://www.adzuna.in/details/5997996462",
+          "retrieved_at": "2026-12-14T18:53:14+00:00"
+        }
+      ]
+    },
+    "skill.data_science.share": {
+      "subject": "Data Science",
+      "kind": "share",
+      "value": 1.3,
+      "unit": "%",
+      "numerator": 1,
+      "denominator": 77,
+      "method": "postings whose excerpt mentions the skill (span-verified, counted once per posting) / analysed posting excerpts; excerpts only, so a lower bound",
+      "confidence": "Medium",
+      "excluded": {},
+      "supporting": [
+        {
+          "posting_id": "5975254354",
+          "values": {
+            "skill": "Data Science",
+            "skill_span": "data analysis, Data Science and automation"
+          },
+          "source_url": "https://www.adzuna.in/details/5975254354",
+          "retrieved_at": "2026-12-14T18:53:14+00:00"
+        }
+      ]
+    },
+    "skill.data_warehousing.share": {
+      "subject": "Data Warehousing",
+      "kind": "share",
+      "value": 1.3,
+      "unit": "%",
+      "numerator": 1,
+      "denominator": 77,
+      "method": "postings whose excerpt mentions the skill (span-verified, counted once per posting) / analysed posting excerpts; excerpts only, so a lower bound",
+      "confidence": "Medium",
+      "excluded": {},
+      "supporting": [
+        {
+          "posting_id": "5984919007",
+          "values": {
+            "skill": "Data Warehousing",
+            "skill_span": "BI/reporting tools and data warehousing"
+          },
+          "source_url": "https://www.adzuna.in/details/5984919007",
+          "retrieved_at": "2026-12-14T18:53:14+00:00"
+        }
+      ]
+    },
+    "skill.databricks.share": {
+      "subject": "Databricks",
+      "kind": "share",
+      "value": 1.3,
+      "unit": "%",
+      "numerator": 1,
+      "denominator": 77,
+      "method": "postings whose excerpt mentions the skill (span-verified, counted once per posting) / analysed posting excerpts; excerpts only, so a lower bound",
+      "confidence": "Medium",
+      "excluded": {},
+      "supporting": [
+        {
+          "posting_id": "5972408749",
+          "values": {
+            "skill": "Databricks",
+            "skill_span": "from SAP to Databricks"
+          },
+          "source_url": "https://www.adzuna.in/details/5972408749",
+          "retrieved_at": "2026-12-14T18:53:15+00:00"
+        }
+      ]
+    },
+    "skill.dax.share": {
+      "subject": "DAX",
+      "kind": "share",
+      "value": 1.3,
+      "unit": "%",
+      "numerator": 1,
+      "denominator": 77,
+      "method": "postings whose excerpt mentions the skill (span-verified, counted once per posting) / analysed posting excerpts; excerpts only, so a lower bound",
+      "confidence": "Medium",
+      "excluded": {},
+      "supporting": [
+        {
+          "posting_id": "5983734064",
+          "values": {
+            "skill": "DAX",
+            "skill_span": "data models using DAX and Power Query"
+          },
+          "source_url": "https://www.adzuna.in/details/5983734064",
+          "retrieved_at": "2026-12-14T18:53:14+00:00"
+        }
+      ]
+    },
+    "skill.elt_etl.share": {
+      "subject": "Elt/Etl",
+      "kind": "share",
+      "value": 1.3,
+      "unit": "%",
+      "numerator": 1,
+      "denominator": 77,
+      "method": "postings whose excerpt mentions the skill (span-verified, counted once per posting) / analysed posting excerpts; excerpts only, so a lower bound",
+      "confidence": "Medium",
+      "excluded": {},
+      "supporting": [
+        {
+          "posting_id": "5935580888",
+          "values": {
+            "skill": "Elt/Etl",
+            "skill_span": "scalable ELT/ETL"
+          },
+          "source_url": "https://www.adzuna.in/details/5935580888",
+          "retrieved_at": "2026-12-14T18:53:57+00:00"
+        }
+      ]
+    },
+    "skill.excel.share": {
+      "subject": "Excel",
+      "kind": "share",
+      "value": 1.3,
+      "unit": "%",
+      "numerator": 1,
+      "denominator": 77,
+      "method": "postings whose excerpt mentions the skill (span-verified, counted once per posting) / analysed posting excerpts; excerpts only, so a lower bound",
+      "confidence": "Medium",
+      "excluded": {},
+      "supporting": [
+        {
+          "posting_id": "5998138358",
+          "values": {
+            "skill": "Excel",
+            "skill_span": "advanced Excel"
+          },
+          "source_url": "https://www.adzuna.in/details/5998138358",
+          "retrieved_at": "2026-12-14T18:54:04+00:00"
+        }
+      ]
+    },
+    "skill.expected_credit_loss_ecl.share": {
+      "subject": "Expected Credit Loss (Ecl",
+      "kind": "share",
+      "value": 1.3,
+      "unit": "%",
+      "numerator": 1,
+      "denominator": 77,
+      "method": "postings whose excerpt mentions the skill (span-verified, counted once per posting) / analysed posting excerpts; excerpts only, so a lower bound",
+      "confidence": "Medium",
+      "excluded": {},
+      "supporting": [
+        {
+          "posting_id": "5987233012",
+          "values": {
+            "skill": "Expected Credit Loss (Ecl",
+            "skill_span": "Expected Credit Loss (ECL)"
+          },
+          "source_url": "https://www.adzuna.in/details/5987233012",
+          "retrieved_at": "2026-12-14T18:53:14+00:00"
+        }
+      ]
+    },
+    "skill.gcp_bigquery.share": {
+      "subject": "Gcp Bigquery",
+      "kind": "share",
+      "value": 1.3,
+      "unit": "%",
+      "numerator": 1,
+      "denominator": 77,
+      "method": "postings whose excerpt mentions the skill (span-verified, counted once per posting) / analysed posting excerpts; excerpts only, so a lower bound",
+      "confidence": "Medium",
+      "excluded": {},
+      "supporting": [
+        {
+          "posting_id": "5931482054",
+          "values": {
+            "skill": "Gcp Bigquery",
+            "skill_span": "Google Cloud Platform (GCP BigQuery)"
+          },
+          "source_url": "https://www.adzuna.in/details/5931482054",
+          "retrieved_at": "2026-12-14T18:53:57+00:00"
+        }
+      ]
+    },
+    "skill.gdw.share": {
+      "subject": "GDW",
+      "kind": "share",
+      "value": 1.3,
+      "unit": "%",
+      "numerator": 1,
+      "denominator": 77,
+      "method": "postings whose excerpt mentions the skill (span-verified, counted once per posting) / analysed posting excerpts; excerpts only, so a lower bound",
+      "confidence": "Medium",
+      "excluded": {},
+      "supporting": [
+        {
+          "posting_id": "5931482054",
+          "values": {
+            "skill": "GDW",
+            "skill_span": "GDW (Global Data Warehouse)"
+          },
+          "source_url": "https://www.adzuna.in/details/5931482054",
+          "retrieved_at": "2026-12-14T18:53:57+00:00"
+        }
+      ]
+    }
+  },
+  "outlook": {
+    "label": "Hard to fill",
+    "rule_id": "O3",
+    "reason": "Hard to fill because employer competition is high across 60 distinct employers, and the skill requirements are specialised. Outlook is a demand-side proxy based on observed employer competition; job ads do not measure candidate supply.",
+    "signals": {
+      "relevant": 77.0,
+      "distinct_employers": 60.0,
+      "top_employer_share": 0.03896103896103896,
+      "role_specificity": "generic",
+      "senior_signal_share": 0.481,
+      "coverage_adequate": true,
+      "relevance_ok": true,
+      "seniority": "any",
+      "extra_downgrade": false,
+      "employer_competition": "high",
+      "specialisation": "specialised",
+      "senior_requested": false
+    },
+    "confidence": "Medium"
+  },
+  "searches": [
+    {
+      "round": 0,
+      "tool_call_id": "toolu_01VPu49EYoticeqp6XhUkR6o",
+      "what": "Data Analyst",
+      "where": "Bangalore",
+      "country_code": "in",
+      "max_days_old": 30,
+      "search_mode": "title_only",
+      "sort_by": "date",
+      "pages_fetched": 2,
+      "results_returned": 60,
+      "provider_total": 60,
+      "retrieved_at": "2026-12-14T18:53:14+00:00",
+      "from_cache": false,
+      "outcome": "ok",
+      "error": null
+    },
+    {
+      "round": 0,
+      "tool_call_id": "toolu_01NUEumNGNgkJHJF31j3uDjw",
+      "what": "Business Data Analyst",
+      "where": "Bangalore",
+      "country_code": "in",
+      "max_days_old": 30,
+      "search_mode": "title_only",
+      "sort_by": "date",
+      "pages_fetched": 1,
+      "results_returned": 2,
+      "provider_total": 2,
+      "retrieved_at": "2026-12-14T18:53:16+00:00",
+      "from_cache": false,
+      "outcome": "ok",
+      "error": null
+    },
+    {
+      "round": 0,
+      "tool_call_id": "toolu_01T3DrCYdQANGicKwu8zi8or",
+      "what": "Data Analytics Analyst",
+      "where": "Bangalore",
+      "country_code": "in",
+      "max_days_old": 30,
+      "search_mode": "title_only",
+      "sort_by": "date",
+      "pages_fetched": 1,
+      "results_returned": 0,
+      "provider_total": 0,
+      "retrieved_at": "2026-12-14T18:53:16+00:00",
+      "from_cache": false,
+      "outcome": "empty",
+      "error": null
+    },
+    {
+      "round": 1,
+      "tool_call_id": "toolu_01TFZZV4ajNaTAsRwkrZY3jq",
+      "what": "Data Analytics Specialist",
+      "where": "Bangalore",
+      "country_code": "in",
+      "max_days_old": 30,
+      "search_mode": "title_only",
+      "sort_by": "date",
+      "pages_fetched": 1,
+      "results_returned": 1,
+      "provider_total": 1,
+      "retrieved_at": "2026-12-14T18:53:38+00:00",
+      "from_cache": false,
+      "outcome": "ok",
+      "error": null
+    },
+    {
+      "round": 1,
+      "tool_call_id": "toolu_015hyvctNisbVefeFSkZRaa4",
+      "what": "Analytics Analyst",
+      "where": "Bangalore",
+      "country_code": "in",
+      "max_days_old": 30,
+      "search_mode": "title_only",
+      "sort_by": "date",
+      "pages_fetched": 1,
+      "results_returned": 20,
+      "provider_total": 20,
+      "retrieved_at": "2026-12-14T18:53:39+00:00",
+      "from_cache": false,
+      "outcome": "ok",
+      "error": null
+    },
+    {
+      "round": 1,
+      "tool_call_id": "toolu_01X2M6d1QBrGW5ygvsQFs7Wk",
+      "what": "Data Analysis Associate",
+      "where": "Bangalore",
+      "country_code": "in",
+      "max_days_old": 30,
+      "search_mode": "title_only",
+      "sort_by": "date",
+      "pages_fetched": 1,
+      "results_returned": 0,
+      "provider_total": 0,
+      "retrieved_at": "2026-12-14T18:53:39+00:00",
+      "from_cache": false,
+      "outcome": "empty",
+      "error": null
+    },
+    {
+      "round": 2,
+      "tool_call_id": "toolu_01W55dK1HiwRFjFaH9n7Ghw8",
+      "what": "Data Analyst",
+      "where": "Bangalore",
+      "country_code": "in",
+      "max_days_old": 60,
+      "search_mode": "title_only",
+      "sort_by": "date",
+      "pages_fetched": 2,
+      "results_returned": 87,
+      "provider_total": 87,
+      "retrieved_at": "2026-12-14T18:53:56+00:00",
+      "from_cache": false,
+      "outcome": "ok",
+      "error": null
+    },
+    {
+      "round": 2,
+      "tool_call_id": "toolu_01T8iBgzVatSpsYE7uuoDVLt",
+      "what": "data analyst SQL reporting dashboards",
+      "where": "Bangalore",
+      "country_code": "in",
+      "max_days_old": 60,
+      "search_mode": "keywords",
+      "sort_by": "date",
+      "pages_fetched": 1,
+      "results_returned": 0,
+      "provider_total": 0,
+      "retrieved_at": "2026-12-14T18:53:57+00:00",
+      "from_cache": false,
+      "outcome": "empty",
+      "error": null
+    },
+    {
+      "round": 2,
+      "tool_call_id": "toolu_01CoM2GZxPcsran8KuMjjzVM",
+      "what": "Data Analytics",
+      "where": "Bangalore",
+      "country_code": "in",
+      "max_days_old": 60,
+      "search_mode": "keywords",
+      "sort_by": "date",
+      "pages_fetched": 5,
+      "results_returned": 250,
+      "provider_total": 1891,
+      "retrieved_at": "2026-12-14T18:53:58+00:00",
+      "from_cache": false,
+      "outcome": "ok",
+      "error": null
+    }
+  ]
+}

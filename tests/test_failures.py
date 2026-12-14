@@ -259,3 +259,11 @@ def test_malformed_tool_args_do_not_crash_the_run(fake_llm, adzuna):
     out = run()
     assert out["query_history"][0].outcome == "invalid_args" and out["query_history"][0].max_days_old == 0
     assert isinstance(out["result"], MarketBrief)
+
+
+def test_artifacts_redact_literal_credentials(fake_llm, adzuna, tmp_path, monkeypatch):
+    from scout import config
+    out = run()
+    monkeypatch.setattr(config, "ADZUNA_APP_ID", "Analyst")   # a value certain to appear in the brief
+    d = write_artifacts(out["result"], tmp_path / "red", out["qa_log"], out["usage"])
+    assert all("Analyst" not in p.read_text(encoding="utf-8") for p in d.iterdir())
